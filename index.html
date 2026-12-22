@@ -46,7 +46,7 @@ label { display:block; font-weight:650; margin-bottom:.3rem; } select { min-widt
 <main id="main" class="wrap">
 <section class="panel selection" aria-labelledby="choose-heading">
 <h2 id="choose-heading">Choose a client vignette</h2>
-<p>Open a fictional client case file, review the intake, encounter, and supporting records, then select it for your EBP Process Note. Save a copy and record its case identifier so you can return to the same case for your checkpoint and final paper. Write your assignment in your own word processor, not on this site.</p>
+<p>Open a fictional client case file, review the intake, both encounters, and supporting records, then select it for your EBP Process Note. Save a copy and record its case identifier so you can return to the same case for your checkpoint and final paper. Write your assignment in your own word processor, not on this site.</p>
 <div class="controls">
 <button class="primary" id="random" type="button" disabled>Randomize case</button>
 <div class="lookup"><label for="lookup">Find a case by identifier or name</label><select id="lookup" disabled><option value="">Select a case</option></select></div>
@@ -79,11 +79,12 @@ const label = c => c.id+" | "+c.name;
 function announce(msg) { if($("case").hidden) $("status").textContent=msg; else $("case-status").textContent=msg; }
 const documentGroups = [
  ["Intake information","intake"],
- ["Initial client encounter","encounter"],
- ["Supporting records","records"]
+ ["Initial client encounter","encounter","Session 1: Initial encounter"],
+ ["Supporting records","records"],
+ ["Follow-up encounter","encounter","Session 2: Follow-up encounter"]
 ];
 function caseText(c) {
- return ["Evidence-Based Practice Client Case File",c.id+" | "+c.name,"Fictional educational case",...documentGroups.flatMap(([group])=>[group.toUpperCase(),...c.sections.filter(s=>s.group===group).flatMap(s=>s.heading==="Case narrative"?[s.text]:[s.heading,s.text])])].join("\n\n")+"\n";
+ return ["Evidence-Based Practice Client Case File",c.id+" | "+c.name,"Fictional educational case",...documentGroups.flatMap(([group,style,title])=>[(title||group).toUpperCase(),...c.sections.filter(s=>s.group===group).flatMap(s=>s.heading==="Case narrative"?[s.text]:[s.heading,s.text])])].join("\n\n")+"\n";
 }
 function setSelected(value) {
  selected=value;
@@ -96,9 +97,9 @@ function setSelected(value) {
 function show(c, lock=false, focus=true) {
  current=c; $("case").hidden=false; $("case-title").textContent="Client case file: "+c.name; $("case-id").textContent="Case identifier: "+c.id;
  $("lookup").value=c.id; $("content").replaceChildren();
- documentGroups.forEach(([group,style],i)=>{
+ documentGroups.forEach(([group,style,displayTitle],i)=>{
  const doc=document.createElement("section");doc.className="case-document "+style;
- const title=document.createElement("h3");title.id="document-title-"+i;title.className="document-title";title.textContent=group;doc.setAttribute("aria-labelledby",title.id);doc.append(title);
+ const title=document.createElement("h3");title.id="document-title-"+i;title.className="document-title";title.textContent=displayTitle||group;doc.setAttribute("aria-labelledby",title.id);doc.append(title);
  const body=document.createElement("div");body.className="document-body";doc.append(body);
  c.sections.filter(s=>s.group===group).forEach(s=>{
  const section=document.createElement("div");section.className="case-section";
@@ -140,7 +141,7 @@ $("copy").addEventListener("click",copy);
 $("print").addEventListener("click",()=>{if(current)window.print()});
 async function init(){
  try {
- const res=await fetch("data/cases-2027.json?v=2");if(!res.ok)throw new Error("Failed to load cases");
+ const res=await fetch("data/cases-2027.json?v=3");if(!res.ok)throw new Error("Failed to load cases");
  bank=await res.json();
  if(!Array.isArray(bank)||!bank.length||bank.some(c=>!c.id||!c.name||!Array.isArray(c.sections)))throw new Error("Invalid data");
  bank.forEach(c=>{const option=document.createElement("option");option.value=c.id;option.textContent=label(c);$("lookup").append(option);});
