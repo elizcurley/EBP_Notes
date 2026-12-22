@@ -5,35 +5,48 @@
     "sections": [
       {
         "heading": "Client profile",
-        "text": "Name: Marcos (he or him)\nAge: 28\nIdentities: Mexican American Latine man\nLanguage: English preferred, fluent Spanish\nFamily: Lives with partner and two children, ages 3 and 7\nEmployment: Line cook at a busy restaurant"
+        "text": "Name: Marcos (he or him)\nAge: 28\nIdentities: Mexican American Latine man\nLanguage: English preferred, fluent Spanish\nFamily: Lives with partner and two children, ages 3 and 7\nEmployment: Line cook at a busy restaurant",
+        "group": "Intake information"
       },
       {
         "heading": "Practice setting",
-        "text": "Community mental health walk-in clinic. Appointments are 30 minutes and follow up scheduling is inconsistent due to long waitlists. Sessions occur in a shared office with minimal sound privacy. The referring provider asked for support after Marcos reported panic-like episodes and trouble working full shifts."
+        "text": "Community mental health walk-in clinic. Appointments are 30 minutes and follow up scheduling is inconsistent due to long waitlists. Sessions occur in a shared office with minimal sound privacy. The referring provider asked for support after Marcos reported panic-like episodes and trouble working full shifts.",
+        "group": "Intake information"
       },
       {
         "heading": "Referral or presenting concern",
-        "text": "Over the past month Marcos has had intense episodes of shortness of breath, dizziness, and sweating. These occur at least twice per week, sometimes more. He has left three work shifts early and missed two entirely. His supervisor has warned him that his hours will be reduced if this continues. He is sleeping about four hours per night and reports frequent irritability at home."
+        "text": "Over the past month Marcos has had intense episodes of shortness of breath, dizziness, and sweating. These occur at least twice per week, sometimes more. He has left three work shifts early and missed two entirely. His supervisor has warned him that his hours will be reduced if this continues. He is sleeping about four hours per night and reports frequent irritability at home.",
+        "group": "Intake information"
       },
       {
         "heading": "Relevant history",
-        "text": "He had similar but milder episodes a few years ago under significant stress. No prior therapy. No substance use. He recently took on extra shifts after his partner’s hours were cut. He reports tension with his partner about finances and parenting roles. He describes long standing pressure to appear calm and capable in front of family. A medical exam two weeks ago found no cardiac concerns. He remains worried something might be physically wrong."
+        "text": "He had similar but milder episodes a few years ago under significant stress. No prior therapy. No substance use. He recently took on extra shifts after his partner’s hours were cut. He reports tension with his partner about finances and parenting roles. He describes long standing pressure to appear calm and capable in front of family. A medical exam two weeks ago found no cardiac concerns. He remains worried something might be physically wrong.",
+        "group": "Intake information"
       },
       {
         "heading": "Client goals and preferences",
-        "text": "He wants the episodes to stop, wants to keep his job, and wants to be more patient with his children. He feels ashamed about missing work and does not want extended therapy commitments. He prefers strategies he can use privately, but he is unsure what that would look like."
+        "text": "He wants the episodes to stop, wants to keep his job, and wants to be more patient with his children. He feels ashamed about missing work and does not want extended therapy commitments. He prefers strategies he can use privately, but he is unsure what that would look like.",
+        "group": "Intake information"
       },
       {
         "heading": "Strengths and supports",
-        "text": "Strong work ethic, reliable employee until recently, close relationship with his children and brother, strong cultural values around providing for family, good problem solving skills in fast paced environments."
+        "text": "Strong work ethic, reliable employee until recently, close relationship with his children and brother, strong cultural values around providing for family, good problem solving skills in fast paced environments.",
+        "group": "Intake information"
       },
       {
         "heading": "Circumstances and access",
-        "text": "His schedule changes weekly and sometimes daily. The family has limited childcare and struggles to cover rent. He worries about being judged by family if he shares what is happening. The apartment is small with little space for privacy. His restaurant does not offer paid sick leave. Attendance at outside appointments is challenging because of transportation and work demands."
+        "text": "His schedule changes weekly and sometimes daily. The family has limited childcare and struggles to cover rent. He worries about being judged by family if he shares what is happening. The apartment is small with little space for privacy. His restaurant does not offer paid sick leave. Attendance at outside appointments is challenging because of transportation and work demands.",
+        "group": "Intake information"
       },
       {
         "heading": "Case narrative",
-        "text": "Marcos sits forward in the chair, elbows on his knees, rubbing his palms together as he talks. He says he feels embarrassed even being here, but he also feels scared. He describes the first recent episode happening during a crowded dinner rush. The kitchen had been short staffed and he had been working for nearly eight hours without a break. Suddenly his chest tightened and his vision blurred. He grabbed the counter to steady himself and thought he might pass out. He told his supervisor he needed air and went outside, where he sat on a crate until the dizziness passed.\n\nSince then the episodes have struck in other places, including at home when helping his daughter with math homework. He reports feeling \"on edge all day\" because he never knows when the next one will happen. He presses a hand to his forehead and says he hates that his children have started watching him closely, as if they sense something is wrong.\n\nHe worries constantly about money. With his partner’s reduced hours, he has been picking up as many shifts as possible. Missing work feels like a failure, but he also feels terrified of having an episode in front of customers. He has begun having trouble focusing at home. His partner has told him he seems distracted and distant. He says he does not know how to explain what is happening without sounding dramatic.\n\nHe avoids discussing these episodes with his parents because he does not want them to think he cannot handle stress. He was raised with the idea that personal problems should be handled privately. He laughs weakly and says that in his family everyone is supposed to be tough.\n\nHe mentions he barely sleeps. He lies awake doing mental math about rent and groceries. When he does fall asleep, he wakes up sweating. He had a medical evaluation recently that found no cardiac issues, but the reassurance has not fully settled him. He is unsure whether the problem is emotional, physical, or something else entirely.\n\nNear the end of the session he looks up and asks if people ever get completely better from something like this. The question hangs in the air, full of hope and fear. He says he wants to feel like himself again, but he does not know where to begin.\n\nReferral Note from Primary Care Provider:\nClient reports three episodes of chest tightness in the past two weeks. ECG normal. Provider suspects anxiety related symptoms. Recommended behavioral health consult due to work impairment."
+        "group": "Initial client encounter",
+        "text": "Marcos sits forward in the chair, elbows on his knees, rubbing his palms together as he talks. He says he feels embarrassed even being here, but he also feels scared. He describes the first recent episode happening during a crowded dinner rush. The kitchen had been short staffed and he had been working for nearly eight hours without a break. Suddenly his chest tightened and his vision blurred. He grabbed the counter to steady himself and thought he might pass out. He told his supervisor he needed air and went outside, where he sat on a crate until the dizziness passed.\n\nSince then the episodes have struck in other places, including at home when helping his daughter with math homework. He reports feeling \"on edge all day\" because he never knows when the next one will happen. He presses a hand to his forehead and says he hates that his children have started watching him closely, as if they sense something is wrong.\n\nHe worries constantly about money. With his partner’s reduced hours, he has been picking up as many shifts as possible. Missing work feels like a failure, but he also feels terrified of having an episode in front of customers. He has begun having trouble focusing at home. His partner has told him he seems distracted and distant. He says he does not know how to explain what is happening without sounding dramatic.\n\nHe avoids discussing these episodes with his parents because he does not want them to think he cannot handle stress. He was raised with the idea that personal problems should be handled privately. He laughs weakly and says that in his family everyone is supposed to be tough.\n\nHe mentions he barely sleeps. He lies awake doing mental math about rent and groceries. When he does fall asleep, he wakes up sweating. He had a medical evaluation recently that found no cardiac issues, but the reassurance has not fully settled him. He is unsure whether the problem is emotional, physical, or something else entirely.\n\nNear the end of the session he looks up and asks if people ever get completely better from something like this. The question hangs in the air, full of hope and fear. He says he wants to feel like himself again, but he does not know where to begin."
+      },
+      {
+        "heading": "Referral note from primary care provider",
+        "text": "Client reports three episodes of chest tightness in the past two weeks. ECG normal. Provider suspects anxiety related symptoms. Recommended behavioral health consult due to work impairment.",
+        "group": "Supporting records"
       }
     ]
   },
@@ -43,35 +56,53 @@
     "sections": [
       {
         "heading": "Client profile",
-        "text": "Age 32. He and him. Black. Works full-time in a warehouse distribution center. Primary caregiver for his mother who has mobility limitations. Lives with his mother and younger sister. Limited health insurance coverage."
+        "text": "Age 32. He and him. Black. Works full-time in a warehouse distribution center. Primary caregiver for his mother who has mobility limitations. Lives with his mother and younger sister. Limited health insurance coverage.",
+        "group": "Intake information"
       },
       {
         "heading": "Practice setting",
-        "text": "Emergency Department social work consult in a busy urban hospital. Brief, private space but significant time pressure. Social worker has 15 minutes before Shawn is discharged."
+        "text": "Emergency Department social work consult in a busy urban hospital. Brief, private space but significant time pressure. Social worker has 15 minutes before Shawn is discharged.",
+        "group": "Intake information"
       },
       {
         "heading": "Referral or presenting concern",
-        "text": "Shawn arrived with severe headaches, dizziness, and a feeling that he might pass out. He has visited the Emergency Department three times in the last two months with similar symptoms. Medical tests are normal, and clinicians suspect stress-related contributors but have not ruled out other causes. Shawn appears embarrassed, saying he \"must be wasting everyone’s time.\""
+        "text": "Shawn arrived with severe headaches, dizziness, and a feeling that he might pass out. He has visited the Emergency Department three times in the last two months with similar symptoms. Medical tests are normal, and clinicians suspect stress-related contributors but have not ruled out other causes. Shawn appears embarrassed, saying he \"must be wasting everyone’s time.\"",
+        "group": "Intake information"
       },
       {
         "heading": "Relevant history",
-        "text": "Shawn works early morning shifts with heavy lifting. He often skips breaks to leave on time to take care of his mother’s needs. He has not seen a primary care provider in over a year because scheduling conflicts make it difficult. He reports worsening sleep, increased irritability, and sometimes feeling \"on edge\" without knowing why. He denies any diagnosis of anxiety or depression. He frequently feels responsible for keeping his family stable after his father’s death."
+        "text": "Shawn works early morning shifts with heavy lifting. He often skips breaks to leave on time to take care of his mother’s needs. He has not seen a primary care provider in over a year because scheduling conflicts make it difficult. He reports worsening sleep, increased irritability, and sometimes feeling \"on edge\" without knowing why. He denies any diagnosis of anxiety or depression. He frequently feels responsible for keeping his family stable after his father’s death.",
+        "group": "Intake information"
       },
       {
         "heading": "Client goals and preferences",
-        "text": "Shawn wants the headaches and dizziness to stop. He wants to \"get back to normal\" and keep his job performance strong. He prefers not to take medications without clear need. He also says he \"doesn’t have time\" for therapy appointments but is open to learning strategies he can do between shifts. He wants to avoid anything that would require rearranging caregiving responsibilities."
+        "text": "Shawn wants the headaches and dizziness to stop. He wants to \"get back to normal\" and keep his job performance strong. He prefers not to take medications without clear need. He also says he \"doesn’t have time\" for therapy appointments but is open to learning strategies he can do between shifts. He wants to avoid anything that would require rearranging caregiving responsibilities.",
+        "group": "Intake information"
       },
       {
         "heading": "Strengths and supports",
-        "text": "Reliable worker. Deeply committed to family. Strong problem-solving skills. Has one close friend at work he trusts. Engaged in his church community when able."
+        "text": "Reliable worker. Deeply committed to family. Strong problem-solving skills. Has one close friend at work he trusts. Engaged in his church community when able.",
+        "group": "Intake information"
       },
       {
         "heading": "Circumstances and access",
-        "text": "Erratic work schedule, transportation challenges, limited access to primary care, caregiver responsibilities, financial strain, internalized expectations to be \"strong.\""
+        "text": "Erratic work schedule, transportation challenges, limited access to primary care, caregiver responsibilities, financial strain, internalized expectations to be \"strong.\"",
+        "group": "Intake information"
       },
       {
         "heading": "Case narrative",
-        "text": "Shawn sits on the edge of the Emergency Department stretcher, shoulders rounded, his work uniform still covered in dust. The bright lights make him wince. He keeps apologizing for \"being back again,\" as though he owes the staff an explanation for his pain. When he shifts, he massages the back of his neck, wincing like the movement itself reminds him of something he’s been trying to ignore.\n\nHe describes waking that morning with a pounding headache that spread behind his eyes. At work, he started feeling lightheaded. He thought the sensation would pass, but it grew worse when he reached for a heavy box. His supervisor insisted he go to the Emergency Department \"just to be safe.\" Instead of relief, Shawn says he feels like a burden.\n\nWhen you ask about stress, he shrugs. \"I mean, everyone’s stressed. That’s life.\" Slowly, details surface: the early shifts with mandatory overtime, the small kitchen paycheck that keeps the household just stable, his mother’s increased mobility challenges, and his fear that if he slows down, everything will fall apart. He laughs softly when you ask about rest. \"Rest is for people with backup plans.\"\n\nShawn admits he has been snapping at his sister more often, which makes him feel guilty. Sleep is inconsistent. He often lies awake, thinking through bills or replaying moments when he could have \"done better.\" The more you gently explore, the more he admits the symptoms have been building for months.\n\nStill, he insists he cannot change his routine. Appointments feel impossible. Asking for help feels disrespectful to everything his parents sacrificed. He says he doesn’t want medication unless absolutely necessary but is open to \"tools or tips\" that won’t require more time off or additional costs.\n\nAs the discharge process begins, Shawn watches the clock anxiously. He needs to get home to help his mother with lunch and prepare for his next shift. He looks exhausted but determined, like someone who cannot imagine putting his own needs first without something else falling apart.\n\nClient Records for Shawn\nRecord 1: ED Nursing Note Excerpt\n\"Patient reports increasing headache frequency for 8 weeks. Describes symptoms as pressure behind eyes, intermittent dizziness. No loss of consciousness. Vital signs stable. Patient states stress at work and caregiving demands but reluctant to discuss further.\"\nRecord 2: Employer Attendance Printout (Summary)\nPast 60 days:\n• Left early 3 times due to symptoms\n• Used 1 sick day\n• Supervisor note: \"Strong worker. Concerned about fatigue.\""
+        "group": "Initial client encounter",
+        "text": "Shawn sits on the edge of the Emergency Department stretcher, shoulders rounded, his work uniform still covered in dust. The bright lights make him wince. He keeps apologizing for \"being back again,\" as though he owes the staff an explanation for his pain. When he shifts, he massages the back of his neck, wincing like the movement itself reminds him of something he’s been trying to ignore.\n\nHe describes waking that morning with a pounding headache that spread behind his eyes. At work, he started feeling lightheaded. He thought the sensation would pass, but it grew worse when he reached for a heavy box. His supervisor insisted he go to the Emergency Department \"just to be safe.\" Instead of relief, Shawn says he feels like a burden.\n\nWhen you ask about stress, he shrugs. \"I mean, everyone’s stressed. That’s life.\" Slowly, details surface: the early shifts with mandatory overtime, the small kitchen paycheck that keeps the household just stable, his mother’s increased mobility challenges, and his fear that if he slows down, everything will fall apart. He laughs softly when you ask about rest. \"Rest is for people with backup plans.\"\n\nShawn admits he has been snapping at his sister more often, which makes him feel guilty. Sleep is inconsistent. He often lies awake, thinking through bills or replaying moments when he could have \"done better.\" The more you gently explore, the more he admits the symptoms have been building for months.\n\nStill, he insists he cannot change his routine. Appointments feel impossible. Asking for help feels disrespectful to everything his parents sacrificed. He says he doesn’t want medication unless absolutely necessary but is open to \"tools or tips\" that won’t require more time off or additional costs.\n\nAs the discharge process begins, Shawn watches the clock anxiously. He needs to get home to help his mother with lunch and prepare for his next shift. He looks exhausted but determined, like someone who cannot imagine putting his own needs first without something else falling apart."
+      },
+      {
+        "heading": "ED Nursing Note Excerpt",
+        "text": "\"Patient reports increasing headache frequency for 8 weeks. Describes symptoms as pressure behind eyes, intermittent dizziness. No loss of consciousness. Vital signs stable. Patient states stress at work and caregiving demands but reluctant to discuss further.\"",
+        "group": "Supporting records"
+      },
+      {
+        "heading": "Employer Attendance Printout (Summary)",
+        "text": "Past 60 days:\n• Left early 3 times due to symptoms\n• Used 1 sick day\n• Supervisor note: \"Strong worker. Concerned about fatigue.\"",
+        "group": "Supporting records"
       }
     ]
   },
@@ -81,35 +112,53 @@
     "sections": [
       {
         "heading": "Client profile",
-        "text": "Age 27. She and her. Recently immigrated from Guatemala. Speaks Spanish; understands some English but prefers Spanish. Lives with her two young children in a family shelter."
+        "text": "Age 27. She and her. Recently immigrated from Guatemala. Speaks Spanish; understands some English but prefers Spanish. Lives with her two young children in a family shelter.",
+        "group": "Intake information"
       },
       {
         "heading": "Practice setting",
-        "text": "Family shelter social work intake room. Limited privacy; frequent interruptions. Shelter requires brief, goal-oriented assessments due to high demand."
+        "text": "Family shelter social work intake room. Limited privacy; frequent interruptions. Shelter requires brief, goal-oriented assessments due to high demand.",
+        "group": "Intake information"
       },
       {
         "heading": "Referral or presenting concern",
-        "text": "Iliana reports persistent feelings of overwhelm, difficulty sleeping, and episodes of sudden crying. She worries she is \"not being a good mother\" because the children \"see her sad.\" Staff observed her appearing distressed during nightly check-in and suggested meeting with the social worker."
+        "text": "Iliana reports persistent feelings of overwhelm, difficulty sleeping, and episodes of sudden crying. She worries she is \"not being a good mother\" because the children \"see her sad.\" Staff observed her appearing distressed during nightly check-in and suggested meeting with the social worker.",
+        "group": "Intake information"
       },
       {
         "heading": "Relevant history",
-        "text": "Iliana left Guatemala after escalating threats from a former partner. She traveled with her children through multiple regions before arriving in the United States. Since arrival, she has focused entirely on survival: securing shelter, food, and school enrollment for her children. She has no local family. She has applied for asylum but has not yet received updates."
+        "text": "Iliana left Guatemala after escalating threats from a former partner. She traveled with her children through multiple regions before arriving in the United States. Since arrival, she has focused entirely on survival: securing shelter, food, and school enrollment for her children. She has no local family. She has applied for asylum but has not yet received updates.",
+        "group": "Intake information"
       },
       {
         "heading": "Client goals and preferences",
-        "text": "She wants to be calm enough to care for her children, sleep better, and stop crying suddenly. She says talking helps but becomes nervous when asked about past experiences. She prefers methods that do not require leaving the shelter until she feels more settled. She does not want to \"take pills that will make her tired.\""
+        "text": "She wants to be calm enough to care for her children, sleep better, and stop crying suddenly. She says talking helps but becomes nervous when asked about past experiences. She prefers methods that do not require leaving the shelter until she feels more settled. She does not want to \"take pills that will make her tired.\"",
+        "group": "Intake information"
       },
       {
         "heading": "Strengths and supports",
-        "text": "Loving parent. Deep cultural and spiritual resilience. Strong connection to her children. Participates in informal mutual aid networks among other Spanish-speaking mothers."
+        "text": "Loving parent. Deep cultural and spiritual resilience. Strong connection to her children. Participates in informal mutual aid networks among other Spanish-speaking mothers.",
+        "group": "Intake information"
       },
       {
         "heading": "Circumstances and access",
-        "text": "Uncertain immigration status, limited English, lack of transportation, shared living space, limited childcare, minimal phone data, high emotional load, and ongoing fear that her former partner may find her."
+        "text": "Uncertain immigration status, limited English, lack of transportation, shared living space, limited childcare, minimal phone data, high emotional load, and ongoing fear that her former partner may find her.",
+        "group": "Intake information"
       },
       {
         "heading": "Case narrative",
-        "text": "The intake room is cramped, and the hum of shelter activity seeps through the thin door. Iliana sits with her hands folded tightly, as if holding herself together. She smiles politely at first, but as she begins describing her last few weeks, tears gather at the edges of her eyes. She apologizes repeatedly for crying, explaining that she \"never used to be like this.\"\n\nShe describes waking in the middle of the night with her heart pounding. She tries to be quiet so she does not wake the children sleeping beside her. During the day, she becomes overwhelmed by simple tasks: filling out paperwork, remembering appointments, managing the shelter schedule. She sometimes feels her vision narrow when both children need her attention at the same time. She says the sadness comes \"like a wave,\" fast and unpredictable.\n\nShe is careful about the details she shares. When you ask gently about her journey to the United States, she hesitates, saying the memories are difficult. She shifts to talking about her children instead. They love school, she says. They are learning English quickly. She wants to be strong for them. She smiles again, briefly, before her face collapses into worry.\n\nIliana says she is afraid to leave the shelter alone. She worries her former partner may somehow find them. She has avoided taking buses because she does not understand the routes. She has one friend in the shelter she trusts, another mother who shares snacks and watches her children during showers. Sometimes Iliana joins the mothers in the hallway for quiet evening conversations, which she says helps.\n\nWhen asked what she hopes will change, she sighs: she wants to feel calm enough to sleep and patient enough to support her children without feeling like she is failing. She does not want medication \"unless there is no other way.\" She says talking helps but she does not want to talk about \"the dangerous things\" yet. Her hands tremble slightly as she rubs her palms together.\n\nThere is a sense that she is holding a very heavy story, but she is not ready to open it. She wants help, but on her terms, slowly, gently.\n\nClient Records for Iliana\nRecord 1: Shelter Nightly Log Entry\n\"Resident tearful during check-in. Reported difficulty sleeping. Children appeared well and engaged. Encouraged to meet with social worker.\"\nRecord 2: School Social Worker Voicemail Transcript Excerpt\n\"Hi, this is the school social worker for Iliana’s children. She seems very committed to their education, but she missed our last meeting. She may need support coordinating appointments.\""
+        "group": "Initial client encounter",
+        "text": "The intake room is cramped, and the hum of shelter activity seeps through the thin door. Iliana sits with her hands folded tightly, as if holding herself together. She smiles politely at first, but as she begins describing her last few weeks, tears gather at the edges of her eyes. She apologizes repeatedly for crying, explaining that she \"never used to be like this.\"\n\nShe describes waking in the middle of the night with her heart pounding. She tries to be quiet so she does not wake the children sleeping beside her. During the day, she becomes overwhelmed by simple tasks: filling out paperwork, remembering appointments, managing the shelter schedule. She sometimes feels her vision narrow when both children need her attention at the same time. She says the sadness comes \"like a wave,\" fast and unpredictable.\n\nShe is careful about the details she shares. When you ask gently about her journey to the United States, she hesitates, saying the memories are difficult. She shifts to talking about her children instead. They love school, she says. They are learning English quickly. She wants to be strong for them. She smiles again, briefly, before her face collapses into worry.\n\nIliana says she is afraid to leave the shelter alone. She worries her former partner may somehow find them. She has avoided taking buses because she does not understand the routes. She has one friend in the shelter she trusts, another mother who shares snacks and watches her children during showers. Sometimes Iliana joins the mothers in the hallway for quiet evening conversations, which she says helps.\n\nWhen asked what she hopes will change, she sighs: she wants to feel calm enough to sleep and patient enough to support her children without feeling like she is failing. She does not want medication \"unless there is no other way.\" She says talking helps but she does not want to talk about \"the dangerous things\" yet. Her hands tremble slightly as she rubs her palms together.\n\nThere is a sense that she is holding a very heavy story, but she is not ready to open it. She wants help, but on her terms, slowly, gently."
+      },
+      {
+        "heading": "Shelter Nightly Log Entry",
+        "text": "\"Resident tearful during check-in. Reported difficulty sleeping. Children appeared well and engaged. Encouraged to meet with social worker.\"",
+        "group": "Supporting records"
+      },
+      {
+        "heading": "School Social Worker Voicemail Transcript Excerpt",
+        "text": "\"Hi, this is the school social worker for Iliana’s children. She seems very committed to their education, but she missed our last meeting. She may need support coordinating appointments.\"",
+        "group": "Supporting records"
       }
     ]
   },
@@ -119,35 +168,53 @@
     "sections": [
       {
         "heading": "Client profile",
-        "text": "Age 24. They and them. White, nonbinary. Works part-time as a graphic design contractor. Lives with two roommates. No formal diagnoses reported. Mild sensory sensitivities and chronic trouble organizing tasks."
+        "text": "Age 24. They and them. White, nonbinary. Works part-time as a graphic design contractor. Lives with two roommates. No formal diagnoses reported. Mild sensory sensitivities and chronic trouble organizing tasks.",
+        "group": "Intake information"
       },
       {
         "heading": "Practice setting",
-        "text": "Community mental health drop-in center. Brief counseling session with 20 minutes available. Semi-private room with occasional hallway noise and interruptions."
+        "text": "Community mental health drop-in center. Brief counseling session with 20 minutes available. Semi-private room with occasional hallway noise and interruptions.",
+        "group": "Intake information"
       },
       {
         "heading": "Referral or presenting concern",
-        "text": "Morgan reports \"meltdowns\" related to missed deadlines and overwhelm. Their contractor work has become unstable because they submit projects late or forget steps. They describe periods of hyperfocus followed by \"crashes\" in which simple tasks feel impossible. They feel ashamed and terrified of disappointing clients."
+        "text": "Morgan reports \"meltdowns\" related to missed deadlines and overwhelm. Their contractor work has become unstable because they submit projects late or forget steps. They describe periods of hyperfocus followed by \"crashes\" in which simple tasks feel impossible. They feel ashamed and terrified of disappointing clients.",
+        "group": "Intake information"
       },
       {
         "heading": "Relevant history",
-        "text": "Morgan did well academically in creative subjects but struggled with organization and time management throughout school. They have always needed reminders and structure. They recently moved and lost their previous social routine. They tried planning apps but became overwhelmed by notifications. They have not been able to maintain consistent therapy due to fluctuating income."
+        "text": "Morgan did well academically in creative subjects but struggled with organization and time management throughout school. They have always needed reminders and structure. They recently moved and lost their previous social routine. They tried planning apps but became overwhelmed by notifications. They have not been able to maintain consistent therapy due to fluctuating income.",
+        "group": "Intake information"
       },
       {
         "heading": "Client goals and preferences",
-        "text": "Morgan wants to manage work tasks without spiraling. They want to \"stop freezing\" when deadlines are approaching. They prefer supports that fit their creative workflow, not highly structured systems. They dislike feeling monitored. They are open to learning strategies that help them regulate emotions and start tasks more easily."
+        "text": "Morgan wants to manage work tasks without spiraling. They want to \"stop freezing\" when deadlines are approaching. They prefer supports that fit their creative workflow, not highly structured systems. They dislike feeling monitored. They are open to learning strategies that help them regulate emotions and start tasks more easily.",
+        "group": "Intake information"
       },
       {
         "heading": "Strengths and supports",
-        "text": "Strong creative skills. Supportive roommates. Good insight into patterns. Engaged in online creative communities. Curious and reflective."
+        "text": "Strong creative skills. Supportive roommates. Good insight into patterns. Engaged in online creative communities. Curious and reflective.",
+        "group": "Intake information"
       },
       {
         "heading": "Circumstances and access",
-        "text": "Irregular income, unpredictable work hours, self-employed pressure, fear of losing clients, crowded living environment, sensory overload in shared spaces, inconsistent sleep."
+        "text": "Irregular income, unpredictable work hours, self-employed pressure, fear of losing clients, crowded living environment, sensory overload in shared spaces, inconsistent sleep.",
+        "group": "Intake information"
       },
       {
         "heading": "Case narrative",
-        "text": "Morgan sits curled forward, both hands wrapped around a large insulated cup they forgot to fill before the appointment. Their eyes flick from the window to the notebooks scattered across the table, as though each one holds a reminder of something undone. They apologize three times before you can tell them they have nothing to apologize for.\n\nThey describe a pattern they cannot break. They accept a design assignment, feel excited, and spend hours sketching. But when it is time to finalize the piece or send drafts, their body seems to shut down. \"It’s like my brain hits a wall,\" they say. They stare at the screen, unable to begin. Their chest tightens, their thoughts race, and suddenly they are cleaning the kitchen or scrolling for hours. By the time they return to the project, they are embarrassed, behind, or both.\n\nThey explain that these shutdowns make them feel like a fraud. Their clients think they are talented, but Morgan fears they will eventually realize \"how broken\" they are. When you ask what they do during overwhelm, Morgan says they try breathing exercises they saw online, but sometimes the exercises make them feel more aware of how \"bad at life skills\" they are.\n\nMorgan moved to the city hoping for independence. They love their roommates but feel guilty when they overhear them reminding Morgan of overdue tasks. At times, they avoid opening emails entirely. \"If I don’t look, I can pretend I’m not disappointing anyone,\" they say, picking at the sleeve of their sweater.\n\nWhen asked about supports that have worked in the past, Morgan brightens slightly. They loved a structured mentorship in college but felt overwhelmed by the weekly assignments. They enjoy working in cafés but find them overstimulating. They are open to strategies that start small and respect their creative process.\n\nAs the meeting ends, Morgan says quietly, \"I just want to feel like I can trust myself again.\" There is exhaustion in their voice, but also a spark of hope that things might feel more manageable with the right approach.\n\nClient Records for Morgan\nRecord 1: Email Excerpt From Client\n\"Hi Morgan, checking in again. We haven’t received the revised draft. Please confirm timeline. Thanks.\"\nRecord 2: Self-Report Note on Phone\n\"To do today: finish banner, send invoice, wash bedding. Feeling stuck. Maybe try starting with one small thing?\""
+        "group": "Initial client encounter",
+        "text": "Morgan sits curled forward, both hands wrapped around a large insulated cup they forgot to fill before the appointment. Their eyes flick from the window to the notebooks scattered across the table, as though each one holds a reminder of something undone. They apologize three times before you can tell them they have nothing to apologize for.\n\nThey describe a pattern they cannot break. They accept a design assignment, feel excited, and spend hours sketching. But when it is time to finalize the piece or send drafts, their body seems to shut down. \"It’s like my brain hits a wall,\" they say. They stare at the screen, unable to begin. Their chest tightens, their thoughts race, and suddenly they are cleaning the kitchen or scrolling for hours. By the time they return to the project, they are embarrassed, behind, or both.\n\nThey explain that these shutdowns make them feel like a fraud. Their clients think they are talented, but Morgan fears they will eventually realize \"how broken\" they are. When you ask what they do during overwhelm, Morgan says they try breathing exercises they saw online, but sometimes the exercises make them feel more aware of how \"bad at life skills\" they are.\n\nMorgan moved to the city hoping for independence. They love their roommates but feel guilty when they overhear them reminding Morgan of overdue tasks. At times, they avoid opening emails entirely. \"If I don’t look, I can pretend I’m not disappointing anyone,\" they say, picking at the sleeve of their sweater.\n\nWhen asked about supports that have worked in the past, Morgan brightens slightly. They loved a structured mentorship in college but felt overwhelmed by the weekly assignments. They enjoy working in cafés but find them overstimulating. They are open to strategies that start small and respect their creative process.\n\nAs the meeting ends, Morgan says quietly, \"I just want to feel like I can trust myself again.\" There is exhaustion in their voice, but also a spark of hope that things might feel more manageable with the right approach."
+      },
+      {
+        "heading": "Email Excerpt From Client",
+        "text": "\"Hi Morgan, checking in again. We haven’t received the revised draft. Please confirm timeline. Thanks.\"",
+        "group": "Supporting records"
+      },
+      {
+        "heading": "Self-Report Note on Phone",
+        "text": "\"To do today: finish banner, send invoice, wash bedding. Feeling stuck. Maybe try starting with one small thing?\"",
+        "group": "Supporting records"
       }
     ]
   },
@@ -157,35 +224,53 @@
     "sections": [
       {
         "heading": "Client profile",
-        "text": "Age 15. She and her. White, autistic student at a specialized public school. Lives with mother and younger brother. Receives school-based support services."
+        "text": "Age 15. She and her. White, autistic student at a specialized public school. Lives with mother and younger brother. Receives school-based support services.",
+        "group": "Intake information"
       },
       {
         "heading": "Practice setting",
-        "text": "School social work office in a specialized education program. Social worker has a scheduled 30-minute session. Moderate privacy but frequent school announcements interrupt."
+        "text": "School social work office in a specialized education program. Social worker has a scheduled 30-minute session. Moderate privacy but frequent school announcements interrupt.",
+        "group": "Intake information"
       },
       {
         "heading": "Referral or presenting concern",
-        "text": "Sofia has missed nine days of school in the past month. Her mother reports that Sofia becomes overwhelmed each morning and refuses to leave the house. Sofia describes intense sensory discomfort in crowded hallways and a \"buzzing\" sensation that builds until she feels she must escape."
+        "text": "Sofia has missed nine days of school in the past month. Her mother reports that Sofia becomes overwhelmed each morning and refuses to leave the house. Sofia describes intense sensory discomfort in crowded hallways and a \"buzzing\" sensation that builds until she feels she must escape.",
+        "group": "Intake information"
       },
       {
         "heading": "Relevant history",
-        "text": "Diagnosed in early childhood. Sensory sensitivities include sound, fluorescent lighting, and unexpected touch. Historically enjoyed school when routines were stable. Changes to school staff and schedules this year disrupted predictability. Sofia has experienced teasing in the past but does not want to discuss details. She has never had difficulty with academic content."
+        "text": "Diagnosed in early childhood. Sensory sensitivities include sound, fluorescent lighting, and unexpected touch. Historically enjoyed school when routines were stable. Changes to school staff and schedules this year disrupted predictability. Sofia has experienced teasing in the past but does not want to discuss details. She has never had difficulty with academic content.",
+        "group": "Intake information"
       },
       {
         "heading": "Client goals and preferences",
-        "text": "Sofia wants the sensory environment to feel manageable. She wants to \"not feel sick\" walking into the building. She prefers strategies she can use privately and dislikes approaches that draw attention. She does not want to talk about social stressors. Her mother wants improved attendance and fewer morning conflicts. The school wants consistency to support learning and planning."
+        "text": "Sofia wants the sensory environment to feel manageable. She wants to \"not feel sick\" walking into the building. She prefers strategies she can use privately and dislikes approaches that draw attention. She does not want to talk about social stressors. Her mother wants improved attendance and fewer morning conflicts. The school wants consistency to support learning and planning.",
+        "group": "Intake information"
       },
       {
         "heading": "Strengths and supports",
-        "text": "High academic abilities. Insight into sensory triggers. Supportive mother. Strong artistic interests. One teacher who understands her communication style."
+        "text": "High academic abilities. Insight into sensory triggers. Supportive mother. Strong artistic interests. One teacher who understands her communication style.",
+        "group": "Intake information"
       },
       {
         "heading": "Circumstances and access",
-        "text": "Long commute on noisy bus, limited quiet spaces at school, unpredictable hallway transitions, parent work schedule, insurance limits for external services."
+        "text": "Long commute on noisy bus, limited quiet spaces at school, unpredictable hallway transitions, parent work schedule, insurance limits for external services.",
+        "group": "Intake information"
       },
       {
         "heading": "Case narrative",
-        "text": "Sofia sits at the small round table with her knees pulled to her chest, her hoodie drawn up around her face. The fluorescent overhead lights flicker slightly. She glances up each time they buzz, then looks back down. Her mother sighs softly, rubbing her temples in exhaustion.\n\nSofia explains that mornings have become unbearable. She wakes up already tense, anticipating the hallway noise. She describes the cafeteria as \"a hundred radios playing different static.\" Even in class, she finds herself bracing for the bell. When she cannot predict sounds or movements, her heartbeat speeds up, and her hands shake. Some days she makes it to the car before crying; other days she refuses to put on her shoes.\n\nHer mother speaks with equal parts frustration and worry. She is afraid that missed days will affect Sofia’s progress. She also fears losing her job when she is late because of morning meltdowns. She feels caught between advocating for her daughter and wanting the school to understand the situation more fully.\n\nSofia avoids discussing peers. When asked about this year’s changes, she shrugs and looks away. She says she does not want to \"make a big deal\" but does not feel comfortable in some spaces anymore. She has one teacher she trusts, who lets her work quietly in a corner when the room gets too loud.\n\nAs you explore her hopes, Sofia quietly says she wants to come to school, but she wants it to feel \"less like drowning.\" She is unsure what would help but says she likes drawing because it feels grounding. She is open to trying small things but fears they will not make a difference.\n\nAs the session ends, her mother asks for guidance, torn between pushing Sofia and protecting her. The tension in the room is palpable: Sofia wants relief, her mother wants stability, and the school wants structure. The path forward is not yet clear.\n\nClient Records for Sofia\nRecord 1: Attendance Summary\nAbsences this month: 9\nTardies: 4\nParent notes: \"Overwhelmed. Could not get on bus.\"\nRecord 2: Teacher Email Excerpt\n\"Sofia is very capable academically. When she is present and comfortable, she participates fully. Major challenge is sensory overload in transitions.\""
+        "group": "Initial client encounter",
+        "text": "Sofia sits at the small round table with her knees pulled to her chest, her hoodie drawn up around her face. The fluorescent overhead lights flicker slightly. She glances up each time they buzz, then looks back down. Her mother sighs softly, rubbing her temples in exhaustion.\n\nSofia explains that mornings have become unbearable. She wakes up already tense, anticipating the hallway noise. She describes the cafeteria as \"a hundred radios playing different static.\" Even in class, she finds herself bracing for the bell. When she cannot predict sounds or movements, her heartbeat speeds up, and her hands shake. Some days she makes it to the car before crying; other days she refuses to put on her shoes.\n\nHer mother speaks with equal parts frustration and worry. She is afraid that missed days will affect Sofia’s progress. She also fears losing her job when she is late because of morning meltdowns. She feels caught between advocating for her daughter and wanting the school to understand the situation more fully.\n\nSofia avoids discussing peers. When asked about this year’s changes, she shrugs and looks away. She says she does not want to \"make a big deal\" but does not feel comfortable in some spaces anymore. She has one teacher she trusts, who lets her work quietly in a corner when the room gets too loud.\n\nAs you explore her hopes, Sofia quietly says she wants to come to school, but she wants it to feel \"less like drowning.\" She is unsure what would help but says she likes drawing because it feels grounding. She is open to trying small things but fears they will not make a difference.\n\nAs the session ends, her mother asks for guidance, torn between pushing Sofia and protecting her. The tension in the room is palpable: Sofia wants relief, her mother wants stability, and the school wants structure. The path forward is not yet clear."
+      },
+      {
+        "heading": "Attendance Summary",
+        "text": "Absences this month: 9\nTardies: 4\nParent notes: \"Overwhelmed. Could not get on bus.\"",
+        "group": "Supporting records"
+      },
+      {
+        "heading": "Teacher Email Excerpt",
+        "text": "\"Sofia is very capable academically. When she is present and comfortable, she participates fully. Major challenge is sensory overload in transitions.\"",
+        "group": "Supporting records"
       }
     ]
   },
@@ -195,35 +280,53 @@
     "sections": [
       {
         "heading": "Client profile",
-        "text": "Age 29. He and him. Mexican American. Works full-time as a server and bar-back at a popular restaurant. Lives with two cousins. Bilingual Spanish and English; prefers English in professional settings. No formal mental health diagnoses reported."
+        "text": "Age 29. He and him. Mexican American. Works full-time as a server and bar-back at a popular restaurant. Lives with two cousins. Bilingual Spanish and English; prefers English in professional settings. No formal mental health diagnoses reported.",
+        "group": "Intake information"
       },
       {
         "heading": "Practice setting",
-        "text": "Community behavioral health walk-in clinic. Semi-private cubicle with limited soundproofing. Social worker has approximately 25 minutes before the next scheduled client."
+        "text": "Community behavioral health walk-in clinic. Semi-private cubicle with limited soundproofing. Social worker has approximately 25 minutes before the next scheduled client.",
+        "group": "Intake information"
       },
       {
         "heading": "Referral or presenting concern",
-        "text": "Mateo reports increasing difficulty staying sober while working in an environment where alcohol is constantly present. He says he has been \"trying to cut back\" for months but feels the work culture makes it nearly impossible. He states he is not drinking every day but admits to \"slipping\" more often, especially after stressful shifts. He feels ashamed and confused about what to do."
+        "text": "Mateo reports increasing difficulty staying sober while working in an environment where alcohol is constantly present. He says he has been \"trying to cut back\" for months but feels the work culture makes it nearly impossible. He states he is not drinking every day but admits to \"slipping\" more often, especially after stressful shifts. He feels ashamed and confused about what to do.",
+        "group": "Intake information"
       },
       {
         "heading": "Relevant history",
-        "text": "Mateo began drinking more heavily two years ago during a stressful breakup. He has had periods of sobriety lasting several weeks. He has never participated in a formal program but has attended a few online support meetings anonymously. His father struggled with alcohol use, and Mateo worries he \"has the same problem.\" His job performance remains strong, but he has been late twice recently after nights of drinking."
+        "text": "Mateo began drinking more heavily two years ago during a stressful breakup. He has had periods of sobriety lasting several weeks. He has never participated in a formal program but has attended a few online support meetings anonymously. His father struggled with alcohol use, and Mateo worries he \"has the same problem.\" His job performance remains strong, but he has been late twice recently after nights of drinking.",
+        "group": "Intake information"
       },
       {
         "heading": "Client goals and preferences",
-        "text": "Mateo wants to avoid drinking after work and avoid \"snowballing\" into old patterns. He does not want to stop working at the restaurant because the income is reliable and he enjoys the customers. He prefers supports that respect his privacy; he does not want coworkers or cousins to know he is seeking help. He is unsure about long-term therapy due to scheduling but is open to strategies he can use before or after shifts."
+        "text": "Mateo wants to avoid drinking after work and avoid \"snowballing\" into old patterns. He does not want to stop working at the restaurant because the income is reliable and he enjoys the customers. He prefers supports that respect his privacy; he does not want coworkers or cousins to know he is seeking help. He is unsure about long-term therapy due to scheduling but is open to strategies he can use before or after shifts.",
+        "group": "Intake information"
       },
       {
         "heading": "Strengths and supports",
-        "text": "Strong interpersonal skills, good work ethic, supportive cousins, pride in his professionalism. Insightful about patterns. Motivated to change. Has access to stable housing."
+        "text": "Strong interpersonal skills, good work ethic, supportive cousins, pride in his professionalism. Insightful about patterns. Motivated to change. Has access to stable housing.",
+        "group": "Intake information"
       },
       {
         "heading": "Circumstances and access",
-        "text": "Restaurant culture normalizes heavy drinking. Coworkers often invite him out after shifts. He feels pressure to join to maintain relationships. Evening work schedules, limited transportation late at night, and fear of stigma also play roles. Family history complicates emotional triggers."
+        "text": "Restaurant culture normalizes heavy drinking. Coworkers often invite him out after shifts. He feels pressure to join to maintain relationships. Evening work schedules, limited transportation late at night, and fear of stigma also play roles. Family history complicates emotional triggers.",
+        "group": "Intake information"
       },
       {
         "heading": "Case narrative",
-        "text": "Mateo arrives wearing his restaurant uniform, smelling faintly of citrus cleaner and fryer oil. He apologizes for the wait even though he is early. Heir leg bounces as he sits, and he keeps adjusting his baseball cap as though he is trying to settle into his own body.\n\nHe explains that last night he drank more than planned after a chaotic dinner rush. A coworker bought a round \"to celebrate surviving Friday,\" and he felt awkward refusing. Once he started drinking, he found himself staying longer than intended. He woke up groggy, ashamed, and terrified he might be \"heading down the same road\" as his father. He emphasizes that he does not drink every day, but the pattern feels familiar and frightening.\n\nWhen you ask what he wants, he says he wants to feel \"in control again.\" He likes his job and the social nature of the work. He does not want to be the person who says no to everything. At the same time, he hates waking up worried he messed up again. He describes a tug-of-war inside himself: the part that enjoys relaxing with coworkers and the part that feels sick afterward. He worries he is disappointing himself and the people he loves.\n\nHe mentions two cousins he lives with who \"party sometimes\" but do not pressure him. He has thought about attending more online meetings but feels embarrassed turning his camera on and anxious about being seen in person. He does not want to quit drinking entirely, at least not right now, but he does want to stop crossing the line he keeps crossing.\n\nDuring quieter moments, he admits he feels lonely after work and finds it easier to join his coworkers than go home to an empty apartment. He wonders if he drinks partly to delay sitting with certain emotions. His eyes well when he says this, but he quickly looks away.\n\nMateo says he needs tools that work when he is exhausted, overstimulated, and surrounded by coworkers who see drinking as bonding. He does not know what those tools might be, but he knows he cannot keep doing things the same way.\n\nClient Records for Mateo\nRecord 1: Shift Manager Note (Informal Text Message)\n\"Hey man, everything ok? You were a little off today. Let me know if you need to swap a shift or something.\"\nRecord 2: Self-Monitoring Screenshot (Notes App)\n\"Days without drinking: 4 … Then 0. Need a plan. I can do better.\""
+        "group": "Initial client encounter",
+        "text": "Mateo arrives wearing his restaurant uniform, smelling faintly of citrus cleaner and fryer oil. He apologizes for the wait even though he is early. Heir leg bounces as he sits, and he keeps adjusting his baseball cap as though he is trying to settle into his own body.\n\nHe explains that last night he drank more than planned after a chaotic dinner rush. A coworker bought a round \"to celebrate surviving Friday,\" and he felt awkward refusing. Once he started drinking, he found himself staying longer than intended. He woke up groggy, ashamed, and terrified he might be \"heading down the same road\" as his father. He emphasizes that he does not drink every day, but the pattern feels familiar and frightening.\n\nWhen you ask what he wants, he says he wants to feel \"in control again.\" He likes his job and the social nature of the work. He does not want to be the person who says no to everything. At the same time, he hates waking up worried he messed up again. He describes a tug-of-war inside himself: the part that enjoys relaxing with coworkers and the part that feels sick afterward. He worries he is disappointing himself and the people he loves.\n\nHe mentions two cousins he lives with who \"party sometimes\" but do not pressure him. He has thought about attending more online meetings but feels embarrassed turning his camera on and anxious about being seen in person. He does not want to quit drinking entirely, at least not right now, but he does want to stop crossing the line he keeps crossing.\n\nDuring quieter moments, he admits he feels lonely after work and finds it easier to join his coworkers than go home to an empty apartment. He wonders if he drinks partly to delay sitting with certain emotions. His eyes well when he says this, but he quickly looks away.\n\nMateo says he needs tools that work when he is exhausted, overstimulated, and surrounded by coworkers who see drinking as bonding. He does not know what those tools might be, but he knows he cannot keep doing things the same way."
+      },
+      {
+        "heading": "Shift Manager Note (Informal Text Message)",
+        "text": "\"Hey man, everything ok? You were a little off today. Let me know if you need to swap a shift or something.\"",
+        "group": "Supporting records"
+      },
+      {
+        "heading": "Self-Monitoring Screenshot (Notes App)",
+        "text": "\"Days without drinking: 4 … Then 0. Need a plan. I can do better.\"",
+        "group": "Supporting records"
       }
     ]
   },
@@ -233,35 +336,53 @@
     "sections": [
       {
         "heading": "Client profile",
-        "text": "Age 34. She and her. Vietnamese American. Lives in a small apartment with her 8-year-old son, Bao. Works evenings at a restaurant. Co-parents informally with Bao’s father, who is inconsistently involved."
+        "text": "Age 34. She and her. Vietnamese American. Lives in a small apartment with her 8-year-old son, Bao. Works evenings at a restaurant. Co-parents informally with Bao’s father, who is inconsistently involved.",
+        "group": "Intake information"
       },
       {
         "heading": "Practice setting",
-        "text": "Pediatric primary care clinic. Short social work appointment following a recent teacher concern form. Limited privacy because of thin walls and occasional staff interruptions. Time-limited session with about 20 minutes available."
+        "text": "Pediatric primary care clinic. Short social work appointment following a recent teacher concern form. Limited privacy because of thin walls and occasional staff interruptions. Time-limited session with about 20 minutes available.",
+        "group": "Intake information"
       },
       {
         "heading": "Referral or presenting concern",
-        "text": "Linh reports that Bao has been more active, unfocused, and argumentative at home and at school. She feels overwhelmed by his behaviors and unsure how to respond effectively. The school has described him as \"disruptive\" and \"off-task.\" Linh fears the school views her as a failing parent and worries Bao is being singled out."
+        "text": "Linh reports that Bao has been more active, unfocused, and argumentative at home and at school. She feels overwhelmed by his behaviors and unsure how to respond effectively. The school has described him as \"disruptive\" and \"off-task.\" Linh fears the school views her as a failing parent and worries Bao is being singled out.",
+        "group": "Intake information"
       },
       {
         "heading": "Relevant history",
-        "text": "Bao started third grade two months ago. His previous school years were smoother, though he always had high energy. The evening work schedule means Linh is often tired when supervising homework, and arguments have increased. Bao becomes frustrated quickly, sometimes crying or shutting down when he cannot focus. Linh reports that she grew up in a context where children were expected to sit still and comply, and she feels confused about how to interpret Bao’s behavior."
+        "text": "Bao started third grade two months ago. His previous school years were smoother, though he always had high energy. The evening work schedule means Linh is often tired when supervising homework, and arguments have increased. Bao becomes frustrated quickly, sometimes crying or shutting down when he cannot focus. Linh reports that she grew up in a context where children were expected to sit still and comply, and she feels confused about how to interpret Bao’s behavior.",
+        "group": "Intake information"
       },
       {
         "heading": "Client goals and preferences",
-        "text": "Linh wants home life to feel calmer and wants Bao to feel supported, not punished. She does not want him to feel \"broken.\" She prefers practical tools she can use at home, especially in the evenings. She is open to learning strategies but worries about language misunderstandings when speaking with school staff. She wants to avoid long weekly programs because of her work schedule."
+        "text": "Linh wants home life to feel calmer and wants Bao to feel supported, not punished. She does not want him to feel \"broken.\" She prefers practical tools she can use at home, especially in the evenings. She is open to learning strategies but worries about language misunderstandings when speaking with school staff. She wants to avoid long weekly programs because of her work schedule.",
+        "group": "Intake information"
       },
       {
         "heading": "Strengths and supports",
-        "text": "Warm relationship with Bao. Strong family values and resilience. Engaged in a Vietnamese community church. Bao is imaginative, curious, and affectionate. Linh is highly motivated to support him."
+        "text": "Warm relationship with Bao. Strong family values and resilience. Engaged in a Vietnamese community church. Bao is imaginative, curious, and affectionate. Linh is highly motivated to support him.",
+        "group": "Intake information"
       },
       {
         "heading": "Circumstances and access",
-        "text": "Evening work shifts; limited childcare; language nuance in school communications; cultural expectations around obedience; limited transportation; financial stress; inconsistent father involvement."
+        "text": "Evening work shifts; limited childcare; language nuance in school communications; cultural expectations around obedience; limited transportation; financial stress; inconsistent father involvement.",
+        "group": "Intake information"
       },
       {
         "heading": "Case narrative",
-        "text": "Linh sits upright in the small clinic office chair, smoothing Bao’s jacket on her lap even though he is not present. Her expression is a mix of worry and exhaustion. She explains that she received a note from the school yesterday describing Bao as \"disruptive\" and \"unusually emotional.\" She did not sleep well because she kept rereading the phrasing, wondering if the teachers blame her.\n\nShe describes Bao as bright and enthusiastic. At home he loves showing her drawings, asking endless questions, and helping in the kitchen. But lately homework has turned into a fight almost every evening. He rushes through math problems, makes mistakes, then becomes upset when she asks him to slow down. Sometimes he cries and says his brain \"feels too busy.\" Linh feels pulled between comforting him and insisting he finish his work.\n\nShe explains that she works long evening shifts at a restaurant, often coming home tired and stressed. She tries to create structure for Bao but feels her energy is limited. In her own childhood, children were expected to sit calmly and complete tasks without negotiation. She feels confused when traditional methods do not seem to work for Bao. \"I tell him to focus, but he cannot,\" she says, her voice breaking slightly. \"I do not understand what he needs from me.\"\n\nAs she talks, her fears come to light. She is worried the school is labeling him too quickly. She is worried teachers will think her parenting is inadequate. She is worried that if she pushes too hard, she will harm his confidence, but if she does not push enough, he will fall behind. She wonders whether other children struggle like this or whether something is wrong.\n\nWhen asked what she hopes will change, Linh says she wants home to feel peaceful again. She wants Bao to succeed without feeling overwhelmed. She wants to understand how to support him in ways that match her values, her schedule, and his needs. She knows she cannot change the pressures of work or school, but she hopes there are tools that can make their evenings less painful.\n\nClient Records for Linh\nRecord 1: Teacher Concern Form Excerpt\n\"Bao frequently leaves his seat, appears distracted, and sometimes refuses directions. Strengths include creativity and verbal engagement. Needs support staying on task.\"\nRecord 2: School Voicemail Transcript\n\"Hello Ms. Nguyen. We would like to schedule a meeting to talk about some supports we think may help. Please call us back when you can.\""
+        "group": "Initial client encounter",
+        "text": "Linh sits upright in the small clinic office chair, smoothing Bao’s jacket on her lap even though he is not present. Her expression is a mix of worry and exhaustion. She explains that she received a note from the school yesterday describing Bao as \"disruptive\" and \"unusually emotional.\" She did not sleep well because she kept rereading the phrasing, wondering if the teachers blame her.\n\nShe describes Bao as bright and enthusiastic. At home he loves showing her drawings, asking endless questions, and helping in the kitchen. But lately homework has turned into a fight almost every evening. He rushes through math problems, makes mistakes, then becomes upset when she asks him to slow down. Sometimes he cries and says his brain \"feels too busy.\" Linh feels pulled between comforting him and insisting he finish his work.\n\nShe explains that she works long evening shifts at a restaurant, often coming home tired and stressed. She tries to create structure for Bao but feels her energy is limited. In her own childhood, children were expected to sit calmly and complete tasks without negotiation. She feels confused when traditional methods do not seem to work for Bao. \"I tell him to focus, but he cannot,\" she says, her voice breaking slightly. \"I do not understand what he needs from me.\"\n\nAs she talks, her fears come to light. She is worried the school is labeling him too quickly. She is worried teachers will think her parenting is inadequate. She is worried that if she pushes too hard, she will harm his confidence, but if she does not push enough, he will fall behind. She wonders whether other children struggle like this or whether something is wrong.\n\nWhen asked what she hopes will change, Linh says she wants home to feel peaceful again. She wants Bao to succeed without feeling overwhelmed. She wants to understand how to support him in ways that match her values, her schedule, and his needs. She knows she cannot change the pressures of work or school, but she hopes there are tools that can make their evenings less painful."
+      },
+      {
+        "heading": "Teacher Concern Form Excerpt",
+        "text": "\"Bao frequently leaves his seat, appears distracted, and sometimes refuses directions. Strengths include creativity and verbal engagement. Needs support staying on task.\"",
+        "group": "Supporting records"
+      },
+      {
+        "heading": "School Voicemail Transcript",
+        "text": "\"Hello Ms. Nguyen. We would like to schedule a meeting to talk about some supports we think may help. Please call us back when you can.\"",
+        "group": "Supporting records"
       }
     ]
   },
@@ -271,35 +392,53 @@
     "sections": [
       {
         "heading": "Client profile",
-        "text": "Age 26. She and her. Afghan American. Works part-time at a bakery. Lives with extended family. English is her preferred language but she sometimes switches to Dari during emotional moments. No formal mental health diagnoses documented."
+        "text": "Age 26. She and her. Afghan American. Works part-time at a bakery. Lives with extended family. English is her preferred language but she sometimes switches to Dari during emotional moments. No formal mental health diagnoses documented.",
+        "group": "Intake information"
       },
       {
         "heading": "Practice setting",
-        "text": "Primary care social work consultation in a busy outpatient clinic. Ten minutes of privacy before the physician returns with discharge instructions. Thin walls, frequent interruptions."
+        "text": "Primary care social work consultation in a busy outpatient clinic. Ten minutes of privacy before the physician returns with discharge instructions. Thin walls, frequent interruptions.",
+        "group": "Intake information"
       },
       {
         "heading": "Referral or presenting concern",
-        "text": "Farah reports severe insomnia, loss of appetite, and persistent stomach tightness. She sometimes feels lightheaded and detached. She came today because her family urged her to \"get checked\" after noticing she has not been sleeping. The physician referred her to the social worker to explore stress-related factors."
+        "text": "Farah reports severe insomnia, loss of appetite, and persistent stomach tightness. She sometimes feels lightheaded and detached. She came today because her family urged her to \"get checked\" after noticing she has not been sleeping. The physician referred her to the social worker to explore stress-related factors.",
+        "group": "Intake information"
       },
       {
         "heading": "Relevant history",
-        "text": "Farah’s father died unexpectedly seven weeks ago. She helped coordinate religious and cultural grieving rituals with her family but has not shared many of her own feelings. She avoids discussing her father at work and says she feels \"numb until nighttime.\" Since the loss, she has taken on additional household responsibilities. She has also been supporting her younger siblings emotionally."
+        "text": "Farah’s father died unexpectedly seven weeks ago. She helped coordinate religious and cultural grieving rituals with her family but has not shared many of her own feelings. She avoids discussing her father at work and says she feels \"numb until nighttime.\" Since the loss, she has taken on additional household responsibilities. She has also been supporting her younger siblings emotionally.",
+        "group": "Intake information"
       },
       {
         "heading": "Client goals and preferences",
-        "text": "Farah wants to sleep again. She wants her stomach to stop hurting and wants mornings to feel bearable. She prefers approaches that respect her cultural mourning practices and does not want to feel pushed to \"move on.\" She does not want medication unless necessary and prefers strategies she can try privately, without disrupting family expectations."
+        "text": "Farah wants to sleep again. She wants her stomach to stop hurting and wants mornings to feel bearable. She prefers approaches that respect her cultural mourning practices and does not want to feel pushed to \"move on.\" She does not want medication unless necessary and prefers strategies she can try privately, without disrupting family expectations.",
+        "group": "Intake information"
       },
       {
         "heading": "Strengths and supports",
-        "text": "Strong family ties. Deep spiritual grounding. Thoughtful, introspective. Supportive workplace supervisor. Strong community connections through her mosque."
+        "text": "Strong family ties. Deep spiritual grounding. Thoughtful, introspective. Supportive workplace supervisor. Strong community connections through her mosque.",
+        "group": "Intake information"
       },
       {
         "heading": "Circumstances and access",
-        "text": "Crowded multigenerational home; nighttime responsibilities; cultural expectations around emotional privacy; limited finances; part-time work instability; immigration stress affecting other family members."
+        "text": "Crowded multigenerational home; nighttime responsibilities; cultural expectations around emotional privacy; limited finances; part-time work instability; immigration stress affecting other family members.",
+        "group": "Intake information"
       },
       {
         "heading": "Case narrative",
-        "text": "Farah sits quietly, hands folded neatly over her purse. She has dark circles beneath her eyes. When she speaks, her voice is soft, as if she is choosing every word carefully. She says she has not slept more than two hours a night for weeks. She lies awake long after everyone has gone to bed, waiting for her body to settle, but instead she feels waves of tightness rolling through her stomach.\n\nShe explains that since her father’s death, she has been holding the family together. Her mother relies on her for translation, paperwork, and emotional encouragement. Her siblings gravitate toward her room at night, seeking comfort. She says she feels honored to care for her family but also overwhelmed. She has not cried in front of them, because she fears it will make them feel even worse.\n\nFarah says she cannot rest because the house is full, and privacy is limited. She describes lying awake listening to relatives snore, cough, whisper in other rooms. When she finally begins to drift, she is startled awake by anxious thoughts that she cannot quite explain. She says it feels like her body is \"running a race without permission.\"\n\nAt work, she keeps her head down and focuses on repetitive tasks. Coworkers ask how she is doing, and she answers politely, but she feels \"hollow.\" When you ask what she needs most, she hesitates, then says she wants the nights to feel less frightening. She wants her mind to slow down enough to breathe. She is open to ideas but not ready for anything that feels too emotionally demanding.\n\nClient Records for Farah\nRecord 1: Primary Care Vitals Summary\nBlood pressure: slightly elevated\nSleep reported: 1–2 hours per night\nAppetite: decreased\nRecord 2: Brief Note From Mother (Translated Summary)\n\"Farah works hard and does not sleep. She keeps everything inside. We are worried.\""
+        "group": "Initial client encounter",
+        "text": "Farah sits quietly, hands folded neatly over her purse. She has dark circles beneath her eyes. When she speaks, her voice is soft, as if she is choosing every word carefully. She says she has not slept more than two hours a night for weeks. She lies awake long after everyone has gone to bed, waiting for her body to settle, but instead she feels waves of tightness rolling through her stomach.\n\nShe explains that since her father’s death, she has been holding the family together. Her mother relies on her for translation, paperwork, and emotional encouragement. Her siblings gravitate toward her room at night, seeking comfort. She says she feels honored to care for her family but also overwhelmed. She has not cried in front of them, because she fears it will make them feel even worse.\n\nFarah says she cannot rest because the house is full, and privacy is limited. She describes lying awake listening to relatives snore, cough, whisper in other rooms. When she finally begins to drift, she is startled awake by anxious thoughts that she cannot quite explain. She says it feels like her body is \"running a race without permission.\"\n\nAt work, she keeps her head down and focuses on repetitive tasks. Coworkers ask how she is doing, and she answers politely, but she feels \"hollow.\" When you ask what she needs most, she hesitates, then says she wants the nights to feel less frightening. She wants her mind to slow down enough to breathe. She is open to ideas but not ready for anything that feels too emotionally demanding."
+      },
+      {
+        "heading": "Primary Care Vitals Summary",
+        "text": "Blood pressure: slightly elevated\nSleep reported: 1–2 hours per night\nAppetite: decreased",
+        "group": "Supporting records"
+      },
+      {
+        "heading": "Brief Note From Mother (Translated Summary)",
+        "text": "\"Farah works hard and does not sleep. She keeps everything inside. We are worried.\"",
+        "group": "Supporting records"
       }
     ]
   },
@@ -309,35 +448,53 @@
     "sections": [
       {
         "heading": "Client profile",
-        "text": "Age 16. They and them. White. Transgender nonbinary teen. Lives with mother and stepfather. Currently enrolled in high school. No documented mental health diagnoses, though school counselor notes emotional shutdowns."
+        "text": "Age 16. They and them. White. Transgender nonbinary teen. Lives with mother and stepfather. Currently enrolled in high school. No documented mental health diagnoses, though school counselor notes emotional shutdowns.",
+        "group": "Intake information"
       },
       {
         "heading": "Practice setting",
-        "text": "School counseling office. Privacy is moderate until class change noise begins. Time-limited session scheduled for 25 minutes."
+        "text": "School counseling office. Privacy is moderate until class change noise begins. Time-limited session scheduled for 25 minutes.",
+        "group": "Intake information"
       },
       {
         "heading": "Referral or presenting concern",
-        "text": "Riley experiences episodes of shutting down during conflict at home. They become silent, freeze physically, and sometimes retreat to their room for hours. Their mother requested counseling support after a recent argument triggered a shutdown that lasted most of an evening. Riley reports feeling overwhelmed, unsafe, and \"disconnected from everything\" during those moments."
+        "text": "Riley experiences episodes of shutting down during conflict at home. They become silent, freeze physically, and sometimes retreat to their room for hours. Their mother requested counseling support after a recent argument triggered a shutdown that lasted most of an evening. Riley reports feeling overwhelmed, unsafe, and \"disconnected from everything\" during those moments.",
+        "group": "Intake information"
       },
       {
         "heading": "Relevant history",
-        "text": "Riley came out as nonbinary last year. Their mother is trying to be affirming but is often unsure about language and boundaries. Their stepfather avoids the topic entirely. The household became more tense after repeated disagreements about clothing, curfews, and school performance. Riley has one close friend and an online art community where they feel understood."
+        "text": "Riley came out as nonbinary last year. Their mother is trying to be affirming but is often unsure about language and boundaries. Their stepfather avoids the topic entirely. The household became more tense after repeated disagreements about clothing, curfews, and school performance. Riley has one close friend and an online art community where they feel understood.",
+        "group": "Intake information"
       },
       {
         "heading": "Client goals and preferences",
-        "text": "Riley wants to feel safe expressing frustration without shutting down. They do not want approaches that require family disclosure unless they choose it. They prefer private strategies they can use during escalating moments. They want to avoid anything that feels like \"forcing emotions out.\""
+        "text": "Riley wants to feel safe expressing frustration without shutting down. They do not want approaches that require family disclosure unless they choose it. They prefer private strategies they can use during escalating moments. They want to avoid anything that feels like \"forcing emotions out.\"",
+        "group": "Intake information"
       },
       {
         "heading": "Strengths and supports",
-        "text": "Creative, thoughtful, strong insight into emotions after the fact. One supportive peer. Access to school counseling. Strong online community."
+        "text": "Creative, thoughtful, strong insight into emotions after the fact. One supportive peer. Access to school counseling. Strong online community.",
+        "group": "Intake information"
       },
       {
         "heading": "Circumstances and access",
-        "text": "Home environment with inconsistent emotional support; gender identity misunderstandings; limited transportation; stepfather’s discomfort with LGBTQ topics; academic pressure; internalized stress around safety."
+        "text": "Home environment with inconsistent emotional support; gender identity misunderstandings; limited transportation; stepfather’s discomfort with LGBTQ topics; academic pressure; internalized stress around safety.",
+        "group": "Intake information"
       },
       {
         "heading": "Case narrative",
-        "text": "Riley sits cross-legged in the counseling chair, sleeves pulled over their hands. Their voice is quiet but steady. They explain that when conflict happens at home, something inside \"switches off.\" They describe feeling heat rise in their face, then a cold sensation spreading through their arms, followed by silence. They say they can hear people talking, but it feels like they cannot move.\n\nLast night’s shutdown began after a small argument about homework. Their mother raised her voice slightly, and Riley felt a surge of panic. They describe it as \"everything getting too loud, too close.\" They retreated to their room, stared at the wall, and lost track of time. When their mother checked in hours later, Riley could not find words to explain what happened.\n\nThey say their mother is trying, but the household feels complicated. Their stepfather does not address their gender at all. Riley says silence from him feels \"heavier than yelling.\" They feel safest online, where friends use their correct name and affirm their identity. At school, they keep their head down but enjoy art class.\n\nWhen asked what they want to be different, Riley thinks for a long time. They say they want a way to stay present during tense moments without going numb. They want to feel like they have tools before shutting down completely. They are open to ideas but want them to feel private, manageable, and not overly emotional.\n\nClient Records for Riley\nRecord 1: Teacher Email Excerpt\n\"Riley is capable but often appears withdrawn after weekends. They participate more in creative activities.\"\nRecord 2: Parent Message to School Counselor\n\"I want to support Riley but do not always know how. When they shut down, they do not talk at all. I need guidance.\""
+        "group": "Initial client encounter",
+        "text": "Riley sits cross-legged in the counseling chair, sleeves pulled over their hands. Their voice is quiet but steady. They explain that when conflict happens at home, something inside \"switches off.\" They describe feeling heat rise in their face, then a cold sensation spreading through their arms, followed by silence. They say they can hear people talking, but it feels like they cannot move.\n\nLast night’s shutdown began after a small argument about homework. Their mother raised her voice slightly, and Riley felt a surge of panic. They describe it as \"everything getting too loud, too close.\" They retreated to their room, stared at the wall, and lost track of time. When their mother checked in hours later, Riley could not find words to explain what happened.\n\nThey say their mother is trying, but the household feels complicated. Their stepfather does not address their gender at all. Riley says silence from him feels \"heavier than yelling.\" They feel safest online, where friends use their correct name and affirm their identity. At school, they keep their head down but enjoy art class.\n\nWhen asked what they want to be different, Riley thinks for a long time. They say they want a way to stay present during tense moments without going numb. They want to feel like they have tools before shutting down completely. They are open to ideas but want them to feel private, manageable, and not overly emotional."
+      },
+      {
+        "heading": "Teacher Email Excerpt",
+        "text": "\"Riley is capable but often appears withdrawn after weekends. They participate more in creative activities.\"",
+        "group": "Supporting records"
+      },
+      {
+        "heading": "Parent Message to School Counselor",
+        "text": "\"I want to support Riley but do not always know how. When they shut down, they do not talk at all. I need guidance.\"",
+        "group": "Supporting records"
       }
     ]
   },
@@ -347,35 +504,53 @@
     "sections": [
       {
         "heading": "Client profile",
-        "text": "Age 72. He and him. Black. Retired bus mechanic. Lives alone in subsidized senior housing. Limited mobility due to osteoarthritis. Widower. Fixed monthly income."
+        "text": "Age 72. He and him. Black. Retired bus mechanic. Lives alone in subsidized senior housing. Limited mobility due to osteoarthritis. Widower. Fixed monthly income.",
+        "group": "Intake information"
       },
       {
         "heading": "Practice setting",
-        "text": "Federally Qualified Health Center primary care social work visit. Scheduled for 20 minutes. Limited privacy because curtains separate exam areas. Social worker is consulted after Mr. Thompson screened positive for low mood and fatigue."
+        "text": "Federally Qualified Health Center primary care social work visit. Scheduled for 20 minutes. Limited privacy because curtains separate exam areas. Social worker is consulted after Mr. Thompson screened positive for low mood and fatigue.",
+        "group": "Intake information"
       },
       {
         "heading": "Referral or presenting concern",
-        "text": "Mr. Thompson reports worsening knee and back pain, low energy, and \"a kind of sadness\" he cannot shake. He says he spends most days sitting in his recliner watching television or staring out the window. He came in today because his daughter insisted after noticing he was \"not himself\" during a recent phone call."
+        "text": "Mr. Thompson reports worsening knee and back pain, low energy, and \"a kind of sadness\" he cannot shake. He says he spends most days sitting in his recliner watching television or staring out the window. He came in today because his daughter insisted after noticing he was \"not himself\" during a recent phone call.",
+        "group": "Intake information"
       },
       {
         "heading": "Relevant history",
-        "text": "Mr. Thompson’s wife died last year after a long illness. He was her primary caregiver. After her death, he remained socially engaged for a few months but slowly withdrew as his mobility worsened. He used to enjoy weekly breakfasts with friends from church but now declines invitations because walking long distances causes pain. He does not drive. His daughter lives two hours away and visits once a month."
+        "text": "Mr. Thompson’s wife died last year after a long illness. He was her primary caregiver. After her death, he remained socially engaged for a few months but slowly withdrew as his mobility worsened. He used to enjoy weekly breakfasts with friends from church but now declines invitations because walking long distances causes pain. He does not drive. His daughter lives two hours away and visits once a month.",
+        "group": "Intake information"
       },
       {
         "heading": "Client goals and preferences",
-        "text": "He wants to feel \"a little lighter.\" He wants to move with less pain and regain energy to enjoy small daily activities. He prefers approaches that respect his independence. He is skeptical of medications for mood, saying he does not want to \"walk around numb.\" He is open to trying things \"that fit my age and my knees.\""
+        "text": "He wants to feel \"a little lighter.\" He wants to move with less pain and regain energy to enjoy small daily activities. He prefers approaches that respect his independence. He is skeptical of medications for mood, saying he does not want to \"walk around numb.\" He is open to trying things \"that fit my age and my knees.\"",
+        "group": "Intake information"
       },
       {
         "heading": "Strengths and supports",
-        "text": "Deep pride in self-reliance. Strong relationship with daughter. Longstanding church connections. Resilient coping history. Compassionate personality."
+        "text": "Deep pride in self-reliance. Strong relationship with daughter. Longstanding church connections. Resilient coping history. Compassionate personality.",
+        "group": "Intake information"
       },
       {
         "heading": "Circumstances and access",
-        "text": "Mobility limitations; transportation challenges; fixed income; grief; social isolation; fear of burdening others; historically negative experiences with dismissive healthcare providers."
+        "text": "Mobility limitations; transportation challenges; fixed income; grief; social isolation; fear of burdening others; historically negative experiences with dismissive healthcare providers.",
+        "group": "Intake information"
       },
       {
         "heading": "Case narrative",
-        "text": "Mr. Thompson settles slowly into the exam chair, gripping the armrest for balance. He jokes that the clinic chairs \"were not made for old knees,\" but the humor lands softly, almost like a memory of how he used to sound. He explains that the pain has been worse since winter started. On cold mornings, he wakes feeling stiff and exhausted before the day even begins.\n\nHe says he spends most days in his recliner because moving around the apartment takes effort. He tries to distract himself with movies, but he often loses focus. Meals have become simpler too, usually canned soup or toast because standing in the kitchen hurts. When you ask about friends or social routines, he shrugs. Most people live across town, and the bus stop is too far to walk reliably. He says it feels embarrassing to cancel plans when his body \"refuses to cooperate.\"\n\nWhen asked about mood, he describes days that blur together. \"I keep thinking about my wife,\" he says quietly. \"The house is too quiet without her.\" He says he talks to her sometimes, just to hear his own voice. He adds that the loneliness sneaks up on him, especially at night. His daughter calls when she can, but he hates worrying her.\n\nHe wants to feel useful again, even in small ways. He misses tinkering with tools or chatting with neighbors. He says he is not sure what would help but knows he cannot continue like this. He does not want to feel numb or dependent but is open to trying \"something that gives me a little push forward.\"\n\nClient Records for Mr. Thompson\nRecord 1: Primary Care Screening Summary\nPHQ-9 score: Moderately elevated\nPain scale: 7 out of 10\nMobility: Uses cane indoors, walker for longer distances\nRecord 2: Daughter’s Phone Message\n\"Dad seems down. He says he is fine, but he is not himself. Please check on him.\""
+        "group": "Initial client encounter",
+        "text": "Mr. Thompson settles slowly into the exam chair, gripping the armrest for balance. He jokes that the clinic chairs \"were not made for old knees,\" but the humor lands softly, almost like a memory of how he used to sound. He explains that the pain has been worse since winter started. On cold mornings, he wakes feeling stiff and exhausted before the day even begins.\n\nHe says he spends most days in his recliner because moving around the apartment takes effort. He tries to distract himself with movies, but he often loses focus. Meals have become simpler too, usually canned soup or toast because standing in the kitchen hurts. When you ask about friends or social routines, he shrugs. Most people live across town, and the bus stop is too far to walk reliably. He says it feels embarrassing to cancel plans when his body \"refuses to cooperate.\"\n\nWhen asked about mood, he describes days that blur together. \"I keep thinking about my wife,\" he says quietly. \"The house is too quiet without her.\" He says he talks to her sometimes, just to hear his own voice. He adds that the loneliness sneaks up on him, especially at night. His daughter calls when she can, but he hates worrying her.\n\nHe wants to feel useful again, even in small ways. He misses tinkering with tools or chatting with neighbors. He says he is not sure what would help but knows he cannot continue like this. He does not want to feel numb or dependent but is open to trying \"something that gives me a little push forward.\""
+      },
+      {
+        "heading": "Primary Care Screening Summary",
+        "text": "PHQ-9 score: Moderately elevated\nPain scale: 7 out of 10\nMobility: Uses cane indoors, walker for longer distances",
+        "group": "Supporting records"
+      },
+      {
+        "heading": "Daughter’s Phone Message",
+        "text": "\"Dad seems down. He says he is fine, but he is not himself. Please check on him.\"",
+        "group": "Supporting records"
       }
     ]
   },
@@ -385,35 +560,53 @@
     "sections": [
       {
         "heading": "Client profile",
-        "text": "Age 31. He and him. Korean American. Released from state prison six weeks ago after serving a two-year sentence. Lives temporarily with his older sister. On community supervision. Part-time warehouse job."
+        "text": "Age 31. He and him. Korean American. Released from state prison six weeks ago after serving a two-year sentence. Lives temporarily with his older sister. On community supervision. Part-time warehouse job.",
+        "group": "Intake information"
       },
       {
         "heading": "Practice setting",
-        "text": "Reentry services intake at a community-based nonprofit. Private office with a 30-minute appointment. Case manager requested a clinical consult because Jae appears tense and overwhelmed."
+        "text": "Reentry services intake at a community-based nonprofit. Private office with a 30-minute appointment. Case manager requested a clinical consult because Jae appears tense and overwhelmed.",
+        "group": "Intake information"
       },
       {
         "heading": "Referral or presenting concern",
-        "text": "Jae reports difficulty controlling worry, irritability, and emotional flooding during daily stress. He has trouble sleeping and experiences intense physical tension when he feels criticized or startled. He says he wants to \"stay on track\" but feels exhausted and overstimulated. He fears any mistake could send him back to prison."
+        "text": "Jae reports difficulty controlling worry, irritability, and emotional flooding during daily stress. He has trouble sleeping and experiences intense physical tension when he feels criticized or startled. He says he wants to \"stay on track\" but feels exhausted and overstimulated. He fears any mistake could send him back to prison.",
+        "group": "Intake information"
       },
       {
         "heading": "Relevant history",
-        "text": "During incarceration, Jae kept to himself and focused on rule compliance. He witnessed several frightening incidents and describes the environment as \"loud, unpredictable, and always on alert.\" Since release, he feels overstimulated by noise, crowds, and open space. He has had two arguments with his sister about house rules. He denies substance use. Community supervision requires strict curfews, weekly check-ins, and consistent employment."
+        "text": "During incarceration, Jae kept to himself and focused on rule compliance. He witnessed several frightening incidents and describes the environment as \"loud, unpredictable, and always on alert.\" Since release, he feels overstimulated by noise, crowds, and open space. He has had two arguments with his sister about house rules. He denies substance use. Community supervision requires strict curfews, weekly check-ins, and consistent employment.",
+        "group": "Intake information"
       },
       {
         "heading": "Client goals and preferences",
-        "text": "Jae wants to remain stably housed, keep his job, and avoid conflict. He wants to handle criticism without feeling overwhelmed. He prefers strategies he can use discreetly at work or at home. He fears opening up too much because he does not want anything documented that could affect his supervision status."
+        "text": "Jae wants to remain stably housed, keep his job, and avoid conflict. He wants to handle criticism without feeling overwhelmed. He prefers strategies he can use discreetly at work or at home. He fears opening up too much because he does not want anything documented that could affect his supervision status.",
+        "group": "Intake information"
       },
       {
         "heading": "Strengths and supports",
-        "text": "Highly motivated. Strong work ethic. Insightful about triggers. Supports from reentry program. Caring sister despite conflict. Desire to rebuild his life."
+        "text": "Highly motivated. Strong work ethic. Insightful about triggers. Supports from reentry program. Caring sister despite conflict. Desire to rebuild his life.",
+        "group": "Intake information"
       },
       {
         "heading": "Circumstances and access",
-        "text": "Strict supervision requirements; fear of legal consequences; stigma; limited autonomy; financial strain; family tension; sensory overstimulation after release; hypervigilance shaped by incarceration."
+        "text": "Strict supervision requirements; fear of legal consequences; stigma; limited autonomy; financial strain; family tension; sensory overstimulation after release; hypervigilance shaped by incarceration.",
+        "group": "Intake information"
       },
       {
         "heading": "Case narrative",
-        "text": "Jae sits on the edge of the chair, posture rigid. He watches every movement in the room, as though measuring safety. When you greet him, he gives a polite nod but keeps his eyes lowered. He explains that since coming home, everything feels \"too big.\" The grocery store aisles, the early-morning buses, even the sky. He says he spent two years indoors with controlled routines, and now the world feels unpredictable.\n\nHe describes waking at 4 a.m. from dreams he cannot fully remember. His chest feels tight, and his heart pounds. At work, he tries to follow instructions carefully, but when tasks shift suddenly or someone raises their voice, he freezes. He fears looking incompetent. He worries that if he loses the job, he will violate supervision requirements.\n\nAt home, the tension is different. He is grateful to live with his sister, but her expectations feel strict. She wants him to relax, but noise from her children overwhelms him. When she asks him questions too quickly, he feels cornered. Last week, after a misunderstanding about chores, he shut down completely and spent hours sitting on the floor of his room, breathing through panic he did not know how to stop.\n\nHe says he keeps thinking about mistakes, even small ones, and imagining terrible consequences. He tries to shake the thoughts off but cannot. He wants tools that do not draw attention, especially at work. He also wants to avoid anything that would lead to disclosures he fears might be misinterpreted by his supervision officer.\n\nHe leans forward near the end of the session and says quietly, \"I want to do this right. I want a life that feels like mine again.\"\n\nClient Records for Jae\nRecord 1: Supervision Compliance Log\nWeek 1: On time\nWeek 2: On time\nWeek 3: On time\nNote: Client appears tense during appointments.\nRecord 2: Warehouse Supervisor Comment\n\"Works hard. Gets overwhelmed with sudden task changes. Needs clear instructions.\""
+        "group": "Initial client encounter",
+        "text": "Jae sits on the edge of the chair, posture rigid. He watches every movement in the room, as though measuring safety. When you greet him, he gives a polite nod but keeps his eyes lowered. He explains that since coming home, everything feels \"too big.\" The grocery store aisles, the early-morning buses, even the sky. He says he spent two years indoors with controlled routines, and now the world feels unpredictable.\n\nHe describes waking at 4 a.m. from dreams he cannot fully remember. His chest feels tight, and his heart pounds. At work, he tries to follow instructions carefully, but when tasks shift suddenly or someone raises their voice, he freezes. He fears looking incompetent. He worries that if he loses the job, he will violate supervision requirements.\n\nAt home, the tension is different. He is grateful to live with his sister, but her expectations feel strict. She wants him to relax, but noise from her children overwhelms him. When she asks him questions too quickly, he feels cornered. Last week, after a misunderstanding about chores, he shut down completely and spent hours sitting on the floor of his room, breathing through panic he did not know how to stop.\n\nHe says he keeps thinking about mistakes, even small ones, and imagining terrible consequences. He tries to shake the thoughts off but cannot. He wants tools that do not draw attention, especially at work. He also wants to avoid anything that would lead to disclosures he fears might be misinterpreted by his supervision officer.\n\nHe leans forward near the end of the session and says quietly, \"I want to do this right. I want a life that feels like mine again.\""
+      },
+      {
+        "heading": "Supervision Compliance Log",
+        "text": "Week 1: On time\nWeek 2: On time\nWeek 3: On time\nNote: Client appears tense during appointments.",
+        "group": "Supporting records"
+      },
+      {
+        "heading": "Warehouse Supervisor Comment",
+        "text": "\"Works hard. Gets overwhelmed with sudden task changes. Needs clear instructions.\"",
+        "group": "Supporting records"
       }
     ]
   },
@@ -423,39 +616,58 @@
     "sections": [
       {
         "heading": "Client profile",
-        "text": "Eleanor (she/her), 79, widowed. Retired school secretary; lives alone in a small house. Two adult children live in different towns. Uses a walker outside the home."
+        "text": "Eleanor (she/her), 79, widowed. Retired school secretary; lives alone in a small house. Two adult children live in different towns. Uses a walker outside the home.",
+        "group": "Intake information"
       },
       {
         "heading": "Practice setting",
-        "text": "Hospital discharge planning; referral for home support after a fall. The inpatient team expects discharge tomorrow."
+        "text": "Hospital discharge planning; referral for home support after a fall. The inpatient team expects discharge tomorrow.",
+        "group": "Intake information"
       },
       {
         "heading": "Referral or presenting concern",
-        "text": "Her daughter wants assisted living; her son believes she can remain at home with weekly visits. Eleanor says both are making decisions before asking her."
+        "text": "Her daughter wants assisted living; her son believes she can remain at home with weekly visits. Eleanor says both are making decisions before asking her.",
+        "group": "Intake information"
       },
       {
         "heading": "Relevant history",
-        "text": "She has had two falls in six months. A neighbor helps with groceries. She recently stopped driving after her vision worsened. She has no recorded cognitive diagnosis; the admitting note says she was confused the first evening after receiving pain medication."
+        "text": "She has had two falls in six months. A neighbor helps with groceries. She recently stopped driving after her vision worsened. She has no recorded cognitive diagnosis; the admitting note says she was confused the first evening after receiving pain medication.",
+        "group": "Intake information"
       },
       {
         "heading": "Client goals and preferences",
-        "text": "She wants to return home, attend her book club, and make decisions herself. She will consider help with bathing but is reluctant to give anyone a house key."
+        "text": "She wants to return home, attend her book club, and make decisions herself. She will consider help with bathing but is reluctant to give anyone a house key.",
+        "group": "Intake information"
       },
       {
         "heading": "Strengths and supports",
-        "text": "She manages most bills online, has a longstanding relationship with her primary care office, and can describe her daily routine. A library volunteer calls every Tuesday."
+        "text": "She manages most bills online, has a longstanding relationship with her primary care office, and can describe her daily routine. A library volunteer calls every Tuesday.",
+        "group": "Intake information"
       },
       {
         "heading": "Circumstances and access",
-        "text": "Her house has steps without a railing and a narrow bathroom. Home-care availability is limited; family members disagree about who will pay for services."
+        "text": "Her house has steps without a railing and a narrow bathroom. Home-care availability is limited; family members disagree about who will pay for services.",
+        "group": "Intake information"
       },
       {
         "heading": "Case narrative",
-        "text": "Eleanor pulls a folded calendar from her bag and points out dates for book club and a neighbor’s birthday. She says she fell while reaching for a dropped phone, not because she forgot where she was. When her daughter enters, Eleanor stops talking and lets her answer questions. Later she explains that her daughter has taken unpaid leave twice and she feels guilty about asking for anything. Her daughter says the family cannot handle another emergency and wants a decision before discharge. Her son tells you by phone that he can check in regularly, but cannot specify which days. Eleanor becomes angry when he suggests cameras in the living room. She says she would be willing to change the house if someone could explain what is necessary. The last discharge plan included home visits, but she remembers only one visit occurring. Nobody has confirmed why."
+        "group": "Initial client encounter",
+        "text": "Eleanor pulls a folded calendar from her bag and points out dates for book club and a neighbor’s birthday. She says she fell while reaching for a dropped phone, not because she forgot where she was. When her daughter enters, Eleanor stops talking and lets her answer questions. Later she explains that her daughter has taken unpaid leave twice and she feels guilty about asking for anything. Her daughter says the family cannot handle another emergency and wants a decision before discharge. Her son tells you by phone that he can check in regularly, but cannot specify which days. Eleanor becomes angry when he suggests cameras in the living room. She says she would be willing to change the house if someone could explain what is necessary. The last discharge plan included home visits, but she remembers only one visit occurring. Nobody has confirmed why.\n\nBefore leaving, you ask Eleanor what a normal Tuesday looks like. She describes feeding her cat, getting the mail, and calling a friend before lunch. When you ask how she would manage groceries, she pauses. “I could ask my neighbor. I haven't asked her yet.” Her daughter interrupts to say the neighbor is not always home. Eleanor replies, “That's why I'd like us to talk about what I can actually do, not just where I should live.”"
       },
       {
-        "heading": "Additional records and perspectives",
-        "text": "Occupational therapy note: independently completed dressing and a simulated medication task; needed assistance stepping over a threshold. Nursing note: repeatedly requested to go home and once asked the same question twice. Daughter’s email: “She sounded completely herself yesterday. I am scared because I live ninety minutes away.”"
+        "heading": "Occupational therapy note",
+        "text": "independently completed dressing and a simulated medication task; needed assistance stepping over a threshold.",
+        "group": "Supporting records"
+      },
+      {
+        "heading": "Nursing note",
+        "text": "repeatedly requested to go home and once asked the same question twice.",
+        "group": "Supporting records"
+      },
+      {
+        "heading": "Daughter’s email",
+        "text": "“She sounded completely herself yesterday. I am scared because I live ninety minutes away.”",
+        "group": "Supporting records"
       }
     ]
   },
@@ -465,39 +677,58 @@
     "sections": [
       {
         "heading": "Client profile",
-        "text": "Darius (he/him), 34, works in a tire shop. Shares an apartment with a cousin. Has two children who live with their other parent."
+        "text": "Darius (he/him), 34, works in a tire shop. Shares an apartment with a cousin. Has two children who live with their other parent.",
+        "group": "Intake information"
       },
       {
         "heading": "Practice setting",
-        "text": "Community behavioral health agency; six sessions required under a diversion agreement. Attendance is reported to the referring agency."
+        "text": "Community behavioral health agency; six sessions required under a diversion agreement. Attendance is reported to the referring agency.",
+        "group": "Intake information"
       },
       {
         "heading": "Referral or presenting concern",
-        "text": "Referral states “anger management following a workplace incident.” Darius says he agreed to attend because he cannot afford to miss work for court hearings."
+        "text": "Referral states “anger management following a workplace incident.” Darius says he agreed to attend because he cannot afford to miss work for court hearings.",
+        "group": "Intake information"
       },
       {
         "heading": "Relevant history",
-        "text": "He describes an argument with a supervisor about unpaid overtime. A coworker reports that Darius raised his voice and walked out; Darius says the supervisor stood in the doorway. No prior treatment records are available. He has previously sought help for sleep difficulties."
+        "text": "He describes an argument with a supervisor about unpaid overtime. A coworker reports that Darius raised his voice and walked out; Darius says the supervisor stood in the doorway. No prior treatment records are available. He has previously sought help for sleep difficulties.",
+        "group": "Intake information"
       },
       {
         "heading": "Client goals and preferences",
-        "text": "He wants the requirement completed and wants to keep his job. He is willing to discuss what happens when conversations become heated but does not want the clinician to assume he is dangerous."
+        "text": "He wants the requirement completed and wants to keep his job. He is willing to discuss what happens when conversations become heated but does not want the clinician to assume he is dangerous.",
+        "group": "Intake information"
       },
       {
         "heading": "Strengths and supports",
-        "text": "Close relationship with his cousin; enjoys coaching his child’s soccer team; has maintained employment for seven years."
+        "text": "Close relationship with his cousin; enjoys coaching his child’s soccer team; has maintained employment for seven years.",
+        "group": "Intake information"
       },
       {
         "heading": "Circumstances and access",
-        "text": "The agency has limited evening hours. Darius is unsure what will be shared with the referring agency, and worries a missed appointment will jeopardize his agreement."
+        "text": "The agency has limited evening hours. Darius is unsure what will be shared with the referring agency, and worries a missed appointment will jeopardize his agreement.",
+        "group": "Intake information"
       },
       {
         "heading": "Case narrative",
-        "text": "Darius sits close to the door and asks what you have to tell the referral source. He says he has already apologized to the coworker who witnessed the argument, but refuses to apologize to the supervisor until his pay is corrected. When asked about other arguments, he describes leaving the room during conflict with his children's other parent. She experiences this as shutting down; he sees it as preventing an escalation. He says he wants to continue seeing the children and would like those conversations to go better. He has trouble explaining whether the incident at work is unusual. He reports rarely sleeping more than five hours since taking a second job. A previous clinician suggested breathing exercises, which he found embarrassing at work. He asks if the sessions can focus on something he actually cares about. As he leaves, he asks whether you will document that he is cooperating."
+        "group": "Initial client encounter",
+        "text": "Darius sits close to the door and asks what you have to tell the referral source. He says he has already apologized to the coworker who witnessed the argument, but refuses to apologize to the supervisor until his pay is corrected. When asked about other arguments, he describes leaving the room during conflict with his children's other parent. She experiences this as shutting down; he sees it as preventing an escalation. He says he wants to continue seeing the children and would like those conversations to go better. He has trouble explaining whether the incident at work is unusual. He reports rarely sleeping more than five hours since taking a second job. A previous clinician suggested breathing exercises, which he found embarrassing at work. He asks if the sessions can focus on something he actually cares about. As he leaves, he asks whether you will document that he is cooperating.\n\nYou ask Darius to describe a recent disagreement that ended differently. He remembers a customer becoming angry when a repair took longer than expected. He asked a coworker to take over for a few minutes and returned when the customer had calmed down. “I knew he wasn't mad at me personally,” he says. Asked what was different about the disagreement with his supervisor, he folds his arms. “That one was about me getting paid.” He is willing to come back, but asks for an appointment after work."
       },
       {
-        "heading": "Additional records and perspectives",
-        "text": "Referral letter: attendance required; no specific curriculum named. Prior intake: “Client guarded; denied having a problem.” Workplace statement: employee left the building voluntarily after the disagreement."
+        "heading": "Referral letter",
+        "text": "attendance required; no specific curriculum named.",
+        "group": "Supporting records"
+      },
+      {
+        "heading": "Prior intake",
+        "text": "“Client guarded; denied having a problem.”",
+        "group": "Supporting records"
+      },
+      {
+        "heading": "Workplace statement",
+        "text": "employee left the building voluntarily after the disagreement.",
+        "group": "Supporting records"
       }
     ]
   },
@@ -507,39 +738,58 @@
     "sections": [
       {
         "heading": "Client profile",
-        "text": "Jules (they/them), 22, currently staying with friends and occasionally sleeping outdoors. Previously enrolled at a community college."
+        "text": "Jules (they/them), 22, currently staying with friends and occasionally sleeping outdoors. Previously enrolled at a community college.",
+        "group": "Intake information"
       },
       {
         "heading": "Practice setting",
-        "text": "A youth drop-in center with a walk-in social worker and limited case management appointments."
+        "text": "A youth drop-in center with a walk-in social worker and limited case management appointments.",
+        "group": "Intake information"
       },
       {
         "heading": "Referral or presenting concern",
-        "text": "Jules requests help replacing identification and finding a place to shower. A volunteer describes them as disengaged with services."
+        "text": "Jules requests help replacing identification and finding a place to shower. A volunteer describes them as disengaged with services.",
+        "group": "Intake information"
       },
       {
         "heading": "Relevant history",
-        "text": "Jules left a relative’s home after repeated conflict. They have changed phone numbers twice because they could not keep up with payments. A prior shelter discharged them after missed curfew; Jules reports needing to work late."
+        "text": "Jules left a relative’s home after repeated conflict. They have changed phone numbers twice because they could not keep up with payments. A prior shelter discharged them after missed curfew; Jules reports needing to work late.",
+        "group": "Intake information"
       },
       {
         "heading": "Client goals and preferences",
-        "text": "They want a safe place to keep belongings and eventually return to school. They decline a shelter bed if it requires leaving their dog behind."
+        "text": "They want a safe place to keep belongings and eventually return to school. They decline a shelter bed if it requires leaving their dog behind.",
+        "group": "Intake information"
       },
       {
         "heading": "Strengths and supports",
-        "text": "They have a friend who helps charge their phone, experience in food service, and a college advisor who has offered to meet remotely."
+        "text": "They have a friend who helps charge their phone, experience in food service, and a college advisor who has offered to meet remotely.",
+        "group": "Intake information"
       },
       {
         "heading": "Circumstances and access",
-        "text": "Several programs require identification or a fixed mailing address. The drop-in center cannot guarantee storage. Jules works sporadic shifts and has irregular access to food and transportation."
+        "text": "Several programs require identification or a fixed mailing address. The drop-in center cannot guarantee storage. Jules works sporadic shifts and has irregular access to food and transportation.",
+        "group": "Intake information"
       },
       {
         "heading": "Case narrative",
-        "text": "Jules arrives with a backpack and asks whether the center can hold a bag while they go to a job interview. Their phone is at four percent. They say that when agencies use the phrase “follow through,” it sounds as if nobody understands how difficult it is to be somewhere at a specific time. They previously received a list of resources and tried two numbers, but both were disconnected or full. They are not interested in being referred for counseling today, though they describe feeling constantly alert when they sleep outside. They talk enthusiastically about a college class and then apologize for getting distracted. They say their dog gives them a reason to get up and is the only thing they can count on. They agree to meet again if it can be arranged around their schedule. The worker is unsure how to contact them if their phone stops working."
+        "group": "Initial client encounter",
+        "text": "Jules arrives with a backpack and asks whether the center can hold a bag while they go to a job interview. Their phone is at four percent. They say that when agencies use the phrase “follow through,” it sounds as if nobody understands how difficult it is to be somewhere at a specific time. They previously received a list of resources and tried two numbers, but both were disconnected or full. They are not interested in being referred for counseling today, though they describe feeling constantly alert when they sleep outside. They talk enthusiastically about a college class and then apologize for getting distracted. They say their dog gives them a reason to get up and is the only thing they can count on. They agree to meet again if it can be arranged around their schedule. The worker is unsure how to contact them if their phone stops working.\n\nWhen you ask what would make a second meeting useful, Jules says, “If I could leave here with one thing actually done, that would be good.” They pull a creased envelope from their backpack. It contains a college notice and an incomplete identification replacement form. The address line is blank. They describe having previously been told to use a friend's address, but are unsure whether mail will stay there long enough for them to collect it. Before leaving, Jules asks when the center is least crowded."
       },
       {
-        "heading": "Additional records and perspectives",
-        "text": "Previous agency note: three appointments missed; referral closed. College advisor email: eligible to re-enroll after resolving an administrative hold. Jules reports never receiving the reminder text for the last appointment."
+        "heading": "Previous agency note",
+        "text": "three appointments missed; referral closed.",
+        "group": "Supporting records"
+      },
+      {
+        "heading": "College advisor email",
+        "text": "eligible to re-enroll after resolving an administrative hold.",
+        "group": "Supporting records"
+      },
+      {
+        "heading": "Client account",
+        "text": "Jules reports never receiving the reminder text for the last appointment.",
+        "group": "Supporting records"
       }
     ]
   },
@@ -549,39 +799,53 @@
     "sections": [
       {
         "heading": "Client profile",
-        "text": "Nadia (she/her), 41, parent of a teenage daughter. Self-employed hair stylist. Admitted voluntarily to a psychiatric unit three days ago."
+        "text": "Nadia (she/her), 41, parent of a teenage daughter. Self-employed hair stylist. Admitted voluntarily to a psychiatric unit three days ago.",
+        "group": "Intake information"
       },
       {
         "heading": "Practice setting",
-        "text": "Inpatient psychiatric social work service; discharge planning conference with Nadia and the treatment team."
+        "text": "Inpatient psychiatric social work service; discharge planning conference with Nadia and the treatment team.",
+        "group": "Intake information"
       },
       {
         "heading": "Referral or presenting concern",
-        "text": "Admitted after several nights of little sleep and intense fear that events around her were connected. She says she came because she did not feel safe being alone."
+        "text": "Admitted after several nights of little sleep and intense fear that events around her were connected. She says she came because she did not feel safe being alone.",
+        "group": "Intake information"
       },
       {
         "heading": "Relevant history",
-        "text": "She describes a difficult experience at another hospital years ago where she felt dismissed. Recent stress includes a business move and her father's death. The team notes a provisional diagnosis; Nadia is uncertain whether it fits."
+        "text": "She describes a difficult experience at another hospital years ago where she felt dismissed. Recent stress includes a business move and her father's death. The team notes a provisional diagnosis; Nadia is uncertain whether it fits.",
+        "group": "Intake information"
       },
       {
         "heading": "Client goals and preferences",
-        "text": "She wants sleep, time to make sense of what happened, and a plan that allows her daughter to remain supported. She wants information about options before agreeing to changes in care."
+        "text": "She wants sleep, time to make sense of what happened, and a plan that allows her daughter to remain supported. She wants information about options before agreeing to changes in care.",
+        "group": "Intake information"
       },
       {
         "heading": "Strengths and supports",
-        "text": "A sister has offered to stay temporarily; Nadia has established primary care and previously found peer support helpful. She keeps notes when conversations feel overwhelming."
+        "text": "A sister has offered to stay temporarily; Nadia has established primary care and previously found peer support helpful. She keeps notes when conversations feel overwhelming.",
+        "group": "Intake information"
       },
       {
         "heading": "Circumstances and access",
-        "text": "Her insurance limits outpatient providers. Taking time off affects income. The team has a short discharge timeline and her sister cannot stay indefinitely."
+        "text": "Her insurance limits outpatient providers. Taking time off affects income. The team has a short discharge timeline and her sister cannot stay indefinitely.",
+        "group": "Intake information"
       },
       {
         "heading": "Case narrative",
-        "text": "Nadia explains that she has not slept well since her father died and that certain coincidences began to feel unusually significant. Today she laughs about one of the events and remains frightened by another. She asks you not to treat every unusual belief as evidence that she cannot be trusted. She says the ward feels safer than being home alone, but that the locked setting reminds her of her previous admission. The nurse believes she is becoming more engaged because she attended group; Nadia says she attended mainly because she wanted to leave her room. Her sister asks whether someone can guarantee that the experience will not happen again. Nadia wants the discharge meeting to include a discussion of what might help her notice changes and whom she could contact for support. She is anxious about a follow-up provider having access to the current records."
+        "group": "Initial client encounter",
+        "text": "Nadia explains that she has not slept well since her father died and that certain coincidences began to feel unusually significant. Today she laughs about one of the events and remains frightened by another. She asks you not to treat every unusual belief as evidence that she cannot be trusted. She says the ward feels safer than being home alone, but that the locked setting reminds her of her previous admission. The nurse believes she is becoming more engaged because she attended group; Nadia says she attended mainly because she wanted to leave her room. Her sister asks whether someone can guarantee that the experience will not happen again. Nadia wants the discharge meeting to include a discussion of what might help her notice changes and whom she could contact for support. She is anxious about a follow-up provider having access to the current records.\n\nYou ask whether there was anyone Nadia felt comfortable speaking with before admission. She names a friend who listened without debating every detail of what she was experiencing. “She asked if I'd eaten. That was actually helpful.” She says she does not want her teenage daughter to become responsible for monitoring her. When you ask what she would consider a helpful change after discharge, she replies, “Being able to do someone's hair again without wondering what every conversation means.” She takes a moment to decide whether she wants that statement included in the team meeting."
       },
       {
-        "heading": "Additional records and perspectives",
-        "text": "Team note: sleep improved over the last two nights; reported distress fluctuates. Nadia’s written question: “How do I know whether this is something I need to manage forever or something that happened because of what was going on?”"
+        "heading": "Team note",
+        "text": "sleep improved over the last two nights; reported distress fluctuates.",
+        "group": "Supporting records"
+      },
+      {
+        "heading": "Nadia’s written question",
+        "text": "“How do I know whether this is something I need to manage forever or something that happened because of what was going on?”",
+        "group": "Supporting records"
       }
     ]
   },
@@ -591,39 +855,53 @@
     "sections": [
       {
         "heading": "Client profile",
-        "text": "Tessa (she/her), 29, mother of two children aged 4 and 8. Works mornings at a grocery store. Children currently staying with her aunt."
+        "text": "Tessa (she/her), 29, mother of two children aged 4 and 8. Works mornings at a grocery store. Children currently staying with her aunt.",
+        "group": "Intake information"
       },
       {
         "heading": "Practice setting",
-        "text": "Child welfare family reunification service. You meet with Tessa individually after a supervised visit."
+        "text": "Child welfare family reunification service. You meet with Tessa individually after a supervised visit.",
+        "group": "Intake information"
       },
       {
         "heading": "Referral or presenting concern",
-        "text": "The case plan requires parenting classes and regular visits. The referring worker reports completion of classes but ongoing concerns about interactions during visits."
+        "text": "The case plan requires parenting classes and regular visits. The referring worker reports completion of classes but ongoing concerns about interactions during visits.",
+        "group": "Intake information"
       },
       {
         "heading": "Relevant history",
-        "text": "Tessa describes having struggled to arrange childcare during a period of housing instability. She has completed the required class, but says the material assumed families had different resources than hers. The older child has recently begun refusing hugs at the start of visits."
+        "text": "Tessa describes having struggled to arrange childcare during a period of housing instability. She has completed the required class, but says the material assumed families had different resources than hers. The older child has recently begun refusing hugs at the start of visits.",
+        "group": "Intake information"
       },
       {
         "heading": "Client goals and preferences",
-        "text": "She wants her children home and wants visits to feel less like a test. She also wants help understanding why the older child behaves differently around her."
+        "text": "She wants her children home and wants visits to feel less like a test. She also wants help understanding why the older child behaves differently around her.",
+        "group": "Intake information"
       },
       {
         "heading": "Strengths and supports",
-        "text": "Her aunt is willing to maintain a connection with both parents. Tessa has secured stable housing and has regularly attended work. She has brought games the children request."
+        "text": "Her aunt is willing to maintain a connection with both parents. Tessa has secured stable housing and has regularly attended work. She has brought games the children request.",
+        "group": "Intake information"
       },
       {
         "heading": "Circumstances and access",
-        "text": "Visits occur in an unfamiliar room; interruptions are common. Tessa can attend only two available time slots. Expectations about what will count as progress have not been explained consistently."
+        "text": "Visits occur in an unfamiliar room; interruptions are common. Tessa can attend only two available time slots. Expectations about what will count as progress have not been explained consistently.",
+        "group": "Intake information"
       },
       {
         "heading": "Case narrative",
-        "text": "Tessa brings certificates from the parenting course and says she has done everything that was asked. She becomes tearful when describing her older child turning away. She says she follows the course advice about consequences, but worries the child interprets her as angry. The visit monitor reports that she repeatedly redirected the children; Tessa says the monitor had previously told her to maintain structure. Her aunt reports that the older child is often quiet after transitions between adults, including transitions unrelated to visits. During one visit, the younger child asked to draw together and Tessa stopped an argument by suggesting everyone take turns choosing colors. Tessa says that felt more like parenting than the formal exercises. She asks whether attending more sessions is what the worker needs or whether someone is looking for a different kind of change. She worries her efforts are invisible."
+        "group": "Initial client encounter",
+        "text": "Tessa brings certificates from the parenting course and says she has done everything that was asked. She becomes tearful when describing her older child turning away. She says she follows the course advice about consequences, but worries the child interprets her as angry. The visit monitor reports that she repeatedly redirected the children; Tessa says the monitor had previously told her to maintain structure. Her aunt reports that the older child is often quiet after transitions between adults, including transitions unrelated to visits. During one visit, the younger child asked to draw together and Tessa stopped an argument by suggesting everyone take turns choosing colors. Tessa says that felt more like parenting than the formal exercises. She asks whether attending more sessions is what the worker needs or whether someone is looking for a different kind of change. She worries her efforts are invisible.\n\nYou ask Tessa to describe a visit she thought went well. She remembers the older child choosing a book and sitting beside her, then pulling away when the monitor prompted a goodbye. “I can't tell whether I did something or whether he just hates saying goodbye.” She explains that the class instructor recommended praising specific behavior, but she sometimes feels artificial repeating the phrases. When you ask what her children might say about visits, she thinks for a moment: “They probably want more time where it feels like we're just together.”"
       },
       {
-        "heading": "Additional records and perspectives",
-        "text": "Visit record: arrived on time; child declined greeting; parent offered choices after disagreement. Case plan: complete parenting curriculum and demonstrate progress during visits; no operational definition of progress provided."
+        "heading": "Visit record",
+        "text": "arrived on time; child declined greeting; parent offered choices after disagreement.",
+        "group": "Supporting records"
+      },
+      {
+        "heading": "Case plan",
+        "text": "complete parenting curriculum and demonstrate progress during visits; no operational definition of progress provided.",
+        "group": "Supporting records"
       }
     ]
   },
@@ -633,39 +911,58 @@
     "sections": [
       {
         "heading": "Client profile",
-        "text": "Andre (he/him), 46, lives with his spouse and works part-time remotely. Previously worked full-time as a mechanic."
+        "text": "Andre (he/him), 46, lives with his spouse and works part-time remotely. Previously worked full-time as a mechanic.",
+        "group": "Intake information"
       },
       {
         "heading": "Practice setting",
-        "text": "Primary care social work referral following several missed specialist appointments."
+        "text": "Primary care social work referral following several missed specialist appointments.",
+        "group": "Intake information"
       },
       {
         "heading": "Referral or presenting concern",
-        "text": "Andre reports persistent fatigue and physical pain that have affected employment and participation in household activities. The referring clinician notes possible mood symptoms."
+        "text": "Andre reports persistent fatigue and physical pain that have affected employment and participation in household activities. The referring clinician notes possible mood symptoms.",
+        "group": "Intake information"
       },
       {
         "heading": "Relevant history",
-        "text": "Symptoms began after an illness two years ago. Andre reports several normal test results and an earlier recommendation for counseling. He says past providers have treated his symptoms as purely psychological; records are incomplete."
+        "text": "Symptoms began after an illness two years ago. Andre reports several normal test results and an earlier recommendation for counseling. He says past providers have treated his symptoms as purely psychological; records are incomplete.",
+        "group": "Intake information"
       },
       {
         "heading": "Client goals and preferences",
-        "text": "He wants to be taken seriously, maintain independence, and reduce pressure on his spouse. He would consider counseling if it is not presented as the explanation for all physical symptoms."
+        "text": "He wants to be taken seriously, maintain independence, and reduce pressure on his spouse. He would consider counseling if it is not presented as the explanation for all physical symptoms.",
+        "group": "Intake information"
       },
       {
         "heading": "Strengths and supports",
-        "text": "He has a supportive spouse, an online community of people with similar experiences, and a flexible employer. He tracks symptoms and activities in a spreadsheet."
+        "text": "He has a supportive spouse, an online community of people with similar experiences, and a flexible employer. He tracks symptoms and activities in a spreadsheet.",
+        "group": "Intake information"
       },
       {
         "heading": "Circumstances and access",
-        "text": "Long appointments are physically tiring; travel to specialists is difficult. Some providers require visits during his working hours. The family is uncertain how changes to his employment could affect benefits."
+        "text": "Long appointments are physically tiring; travel to specialists is difficult. Some providers require visits during his working hours. The family is uncertain how changes to his employment could affect benefits.",
+        "group": "Intake information"
       },
       {
         "heading": "Case narrative",
-        "text": "Andre brings a graph of fatigue and activity levels to the visit and asks whether anyone will look at it. He says that on a good day he can do grocery shopping, attend a family dinner, or finish a work assignment, but not all three. He used to exercise regularly and dislikes being told to start with a daily walk because he does not know what his body will tolerate on a given day. His spouse reports that he appears discouraged and rarely makes plans; Andre says avoiding plans is often practical rather than a loss of interest. He acknowledges feeling angry and lonely about the changes in his life. He is unsure how to communicate the difference between experiencing distress and attributing his symptoms to distress. He asks whether the social worker can help him speak with the medical team without making the next appointment feel adversarial."
+        "group": "Initial client encounter",
+        "text": "Andre brings a graph of fatigue and activity levels to the visit and asks whether anyone will look at it. He says that on a good day he can do grocery shopping, attend a family dinner, or finish a work assignment, but not all three. He used to exercise regularly and dislikes being told to start with a daily walk because he does not know what his body will tolerate on a given day. His spouse reports that he appears discouraged and rarely makes plans; Andre says avoiding plans is often practical rather than a loss of interest. He acknowledges feeling angry and lonely about the changes in his life. He is unsure how to communicate the difference between experiencing distress and attributing his symptoms to distress. He asks whether the social worker can help him speak with the medical team without making the next appointment feel adversarial.\n\nYou ask Andre about the days he feels less isolated. He describes a friend who comes over to play cards and brings food without expecting him to entertain. He says they sometimes discuss his health and sometimes do not. “I miss being invited without having to explain if I can make it.” He points to several entries in his activity log, noting that a busy afternoon may look manageable in isolation. Asked what he wants the next referral to accomplish, he says he wants to understand his options without losing more of his limited energy arranging appointments."
       },
       {
-        "heading": "Additional records and perspectives",
-        "text": "Referral: “Difficulty engaging in recommended activity; consider behavioral health.” Andre’s activity log shows substantial variation across days. Spouse reports that fatigue sometimes increases the day after errands."
+        "heading": "Referral",
+        "text": "“Difficulty engaging in recommended activity; consider behavioral health.”",
+        "group": "Supporting records"
+      },
+      {
+        "heading": "Client activity log",
+        "text": "Andre’s activity log shows substantial variation across days.",
+        "group": "Supporting records"
+      },
+      {
+        "heading": "Spouse's account",
+        "text": "Spouse reports that fatigue sometimes increases the day after errands.",
+        "group": "Supporting records"
       }
     ]
   },
@@ -675,39 +972,48 @@
     "sections": [
       {
         "heading": "Client profile",
-        "text": "Sam (he/him), 36, and Priya (she/her), 35, together for nine years. Both work full-time and have a six-year-old child. They both consented to an initial couples consultation."
+        "text": "Sam (he/him), 36, and Priya (she/her), 35, together for nine years. Both work full-time and have a six-year-old child. They both consented to an initial couples consultation.",
+        "group": "Intake information"
       },
       {
         "heading": "Practice setting",
-        "text": "Community family counseling center; initial consultation with both partners present."
+        "text": "Community family counseling center; initial consultation with both partners present.",
+        "group": "Intake information"
       },
       {
         "heading": "Referral or presenting concern",
-        "text": "They report repetitive conflict about household decisions and caregiving. Sam says conversations regularly become interrogations; Priya says she is left with all the planning."
+        "text": "They report repetitive conflict about household decisions and caregiving. Sam says conversations regularly become interrogations; Priya says she is left with all the planning.",
+        "group": "Intake information"
       },
       {
         "heading": "Relevant history",
-        "text": "They describe having cooperated successfully during a family illness. Conflict worsened after a schedule change and Sam’s new job. Both completed an individual intake; each reported different examples of feeling dismissed."
+        "text": "They describe having cooperated successfully during a family illness. Conflict worsened after a schedule change and Sam’s new job. Both completed an individual intake; each reported different examples of feeling dismissed.",
+        "group": "Intake information"
       },
       {
         "heading": "Client goals and preferences",
-        "text": "They want to reduce arguments and remain together. Priya wants follow-through on commitments; Sam wants space to think without being repeatedly questioned. They disagree on what would count as improvement."
+        "text": "They want to reduce arguments and remain together. Priya wants follow-through on commitments; Sam wants space to think without being repeatedly questioned. They disagree on what would count as improvement.",
+        "group": "Intake information"
       },
       {
         "heading": "Strengths and supports",
-        "text": "Both describe affection for each other, enjoy shared hobbies, and identify times they have solved practical problems together. Both are willing to return if the process feels fair."
+        "text": "Both describe affection for each other, enjoy shared hobbies, and identify times they have solved practical problems together. Both are willing to return if the process feels fair.",
+        "group": "Intake information"
       },
       {
         "heading": "Circumstances and access",
-        "text": "Childcare limits appointments. Their schedules overlap poorly; family members offer conflicting advice. Neither knows which individual information will be shared with the other."
+        "text": "Childcare limits appointments. Their schedules overlap poorly; family members offer conflicting advice. Neither knows which individual information will be shared with the other.",
+        "group": "Intake information"
       },
       {
         "heading": "Case narrative",
-        "text": "Priya says she asked Sam three times to schedule a repair after their child noticed water dripping from the ceiling. Sam says he had already called someone and was waiting for a response; he did not tell her because he did not want to promise something he could not deliver. Priya says silence, not the delay, was the problem. Sam recalls that during a recent family emergency she trusted him to handle a complicated set of calls, and he appreciated that. Both agree the current pattern is exhausting. Priya laughs when Sam describes feeling interviewed, then apologizes and says she does not know how to stop worrying if she has no information. Sam says he sometimes agrees to requests simply to end a conversation. Neither reports physical harm on the initial forms; the clinician has not yet completed individual safety screening. Sam asks whether the clinician can settle who is being unreasonable. Priya says she hopes someone can help them actually understand each other."
+        "group": "Initial client encounter",
+        "text": "Priya says she asked Sam three times to schedule a repair after their child noticed water dripping from the ceiling. Sam says he had already called someone and was waiting for a response; he did not tell her because he did not want to promise something he could not deliver. Priya says silence, not the delay, was the problem. Sam recalls that during a recent family emergency she trusted him to handle a complicated set of calls, and he appreciated that. Both agree the current pattern is exhausting. Priya laughs when Sam describes feeling interviewed, then apologizes and says she does not know how to stop worrying if she has no information. Sam says he sometimes agrees to requests simply to end a conversation. Neither reports physical harm on the initial forms; the clinician has not yet completed individual safety screening. Sam asks whether the clinician can settle who is being unreasonable. Priya says she hopes someone can help them actually understand each other.\n\nYou ask each partner to describe something the other does that they would miss if it stopped. Priya describes Sam reading to their child at bedtime; Sam describes Priya remembering which family members need a call. When asked what happens after a disagreement, Priya explains that she tends to bring it up again the following day. Sam says he often assumes the conversation has ended. “I don't know we're having the same argument until we're already in it.” They disagree about whether they usually reach an agreement or just stop talking."
       },
       {
-        "heading": "Additional records and perspectives",
-        "text": "Separate intake forms: both identify communication as a concern; only Priya identifies unequal mental load. Sam lists withdrawal during disagreements; Priya lists repeated checking when uncertain."
+        "heading": "Separate intake forms",
+        "text": "both identify communication as a concern; only Priya identifies unequal mental load. Sam lists withdrawal during disagreements; Priya lists repeated checking when uncertain.",
+        "group": "Supporting records"
       }
     ]
   },
@@ -717,39 +1023,58 @@
     "sections": [
       {
         "heading": "Client profile",
-        "text": "Micah (he/they), 15, lives with a licensed foster caregiver and another youth. Attends ninth grade with an individualized education plan."
+        "text": "Micah (he/they), 15, lives with a licensed foster caregiver and another youth. Attends ninth grade with an individualized education plan.",
+        "group": "Intake information"
       },
       {
         "heading": "Practice setting",
-        "text": "School social work consultation following an increase in absences and disagreements in class."
+        "text": "School social work consultation following an increase in absences and disagreements in class.",
+        "group": "Intake information"
       },
       {
         "heading": "Referral or presenting concern",
-        "text": "Teachers report that Micah leaves class without permission. The caregiver says mornings have become difficult. Micah says school is loud and people keep asking personal questions."
+        "text": "Teachers report that Micah leaves class without permission. The caregiver says mornings have become difficult. Micah says school is loud and people keep asking personal questions.",
+        "group": "Intake information"
       },
       {
         "heading": "Relevant history",
-        "text": "Case records list several placements and differing descriptions of behavior, including oppositional behavior and attention difficulties. Micah recalls finding a previous school counselor helpful, but has not met the current counselor privately."
+        "text": "Case records list several placements and differing descriptions of behavior, including oppositional behavior and attention difficulties. Micah recalls finding a previous school counselor helpful, but has not met the current counselor privately.",
+        "group": "Intake information"
       },
       {
         "heading": "Client goals and preferences",
-        "text": "Micah wants fewer adults discussing his history, to remain at the current school, and to attend art club. They do not want an automatic behavior plan based on prior records."
+        "text": "Micah wants fewer adults discussing his history, to remain at the current school, and to attend art club. They do not want an automatic behavior plan based on prior records.",
+        "group": "Intake information"
       },
       {
         "heading": "Strengths and supports",
-        "text": "Enjoys drawing, maintains contact with a previous foster sibling, and has a positive relationship with the art teacher. He can identify some situations that make class difficult."
+        "text": "Enjoys drawing, maintains contact with a previous foster sibling, and has a positive relationship with the art teacher. He can identify some situations that make class difficult.",
+        "group": "Intake information"
       },
       {
         "heading": "Circumstances and access",
-        "text": "The bus arrives before the caregiver returns from an overnight shift. Staff turnover has affected case communication. Academic supports vary among classes."
+        "text": "The bus arrives before the caregiver returns from an overnight shift. Staff turnover has affected case communication. Academic supports vary among classes.",
+        "group": "Intake information"
       },
       {
         "heading": "Case narrative",
-        "text": "Micah arrives at the office after missing math. He reports that a student asked why he lived with someone who was not his parent, and other students laughed. He says the teacher told him to sit down rather than respond, so he walked out. The teacher describes the incident as leaving after a routine direction and does not recall the peer comments. The foster caregiver says Micah did well during a recent weekend when the house was quiet and there was a clear schedule. They worry the school will suspend him and ask if a consequence plan is needed. Micah tells you that sometimes leaving class is the only way to avoid crying where people can see. He also says he is behind in math and does not want everyone to know. He asks whether he can take breaks without explaining his placement history. The school has not yet reviewed how his current supports are being implemented."
+        "group": "Initial client encounter",
+        "text": "Micah arrives at the office after missing math. He reports that a student asked why he lived with someone who was not his parent, and other students laughed. He says the teacher told him to sit down rather than respond, so he walked out. The teacher describes the incident as leaving after a routine direction and does not recall the peer comments. The foster caregiver says Micah did well during a recent weekend when the house was quiet and there was a clear schedule. They worry the school will suspend him and ask if a consequence plan is needed. Micah tells you that sometimes leaving class is the only way to avoid crying where people can see. He also says he is behind in math and does not want everyone to know. He asks whether he can take breaks without explaining his placement history. The school has not yet reviewed how his current supports are being implemented.\n\nYou ask Micah to describe a class where leaving the room does not feel necessary. He names art and says the teacher usually demonstrates the task before asking everyone to begin. “If I don't get it, I can look at what she's doing instead of asking in front of everybody.” He cannot recall whether the math teacher has seen his current education plan. When the bell rings, he asks whether the social worker will tell the teacher everything he said. He would like to return to math tomorrow but is worried the other students will ask where he went."
       },
       {
-        "heading": "Additional records and perspectives",
-        "text": "School record: four absences over two weeks; three class exits. Art teacher: stays after class to help organize supplies; asks for clarification when work is unfamiliar. Caregiver reports difficulty getting Micah to the bus after late caseworker visits."
+        "heading": "School record",
+        "text": "four absences over two weeks; three class exits.",
+        "group": "Supporting records"
+      },
+      {
+        "heading": "Art teacher",
+        "text": "stays after class to help organize supplies; asks for clarification when work is unfamiliar.",
+        "group": "Supporting records"
+      },
+      {
+        "heading": "Caregiver's account",
+        "text": "Caregiver reports difficulty getting Micah to the bus after late caseworker visits.",
+        "group": "Supporting records"
       }
     ]
   },
@@ -759,39 +1084,53 @@
     "sections": [
       {
         "heading": "Client profile",
-        "text": "Ruth Bennett (she/her), 62, recently diagnosed with advanced cancer. Lives with her partner Lewis. Adult children Erin and Maya live nearby."
+        "text": "Ruth Bennett (she/her), 62, recently diagnosed with advanced cancer. Lives with her partner Lewis. Adult children Erin and Maya live nearby.",
+        "group": "Intake information"
       },
       {
         "heading": "Practice setting",
-        "text": "Hospital oncology social work; family meeting requested by Ruth’s adult children. Ruth has agreed to a meeting but asks to speak privately first."
+        "text": "Hospital oncology social work; family meeting requested by Ruth’s adult children. Ruth has agreed to a meeting but asks to speak privately first.",
+        "group": "Intake information"
       },
       {
         "heading": "Referral or presenting concern",
-        "text": "Family members disagree about how much prognostic information should be discussed and what caregiving arrangements are realistic."
+        "text": "Family members disagree about how much prognostic information should be discussed and what caregiving arrangements are realistic.",
+        "group": "Intake information"
       },
       {
         "heading": "Relevant history",
-        "text": "Ruth has previously been the primary caregiver for Lewis, who has mobility limitations. Erin wants to take leave from work; Maya has offered to organize outside help. Ruth reports that her prior experience caring for a dying relative shaped her preferences."
+        "text": "Ruth has previously been the primary caregiver for Lewis, who has mobility limitations. Erin wants to take leave from work; Maya has offered to organize outside help. Ruth reports that her prior experience caring for a dying relative shaped her preferences.",
+        "group": "Intake information"
       },
       {
         "heading": "Client goals and preferences",
-        "text": "Ruth wants clear information and hopes to spend time at home with her partner. She does not want her children making sacrifices without discussing them. Erin wants to preserve hope; Maya wants concrete plans."
+        "text": "Ruth wants clear information and hopes to spend time at home with her partner. She does not want her children making sacrifices without discussing them. Erin wants to preserve hope; Maya wants concrete plans.",
+        "group": "Intake information"
       },
       {
         "heading": "Strengths and supports",
-        "text": "The family has a history of cooperating in emergencies. Ruth identifies a close friend and a nurse she trusts. The oncology office has a social work contact."
+        "text": "The family has a history of cooperating in emergencies. Ruth identifies a close friend and a nurse she trusts. The oncology office has a social work contact.",
+        "group": "Intake information"
       },
       {
         "heading": "Circumstances and access",
-        "text": "The home is small, finances are tight, and available caregivers have competing responsibilities. The family has received information from different clinicians and remembers it differently."
+        "text": "The home is small, finances are tight, and available caregivers have competing responsibilities. The family has received information from different clinicians and remembers it differently.",
+        "group": "Intake information"
       },
       {
         "heading": "Case narrative",
-        "text": "Ruth says she understands that the treatment team is concerned but does not know which parts of the plan are negotiable. She asks if she can tell you what she does not want before the family meeting. She explains that she wishes to avoid unnecessary hospital trips but also does not want Lewis left unsupported. Erin arrives carrying a notebook of questions and asks whether discussing practical preparations will make Ruth lose hope. Maya responds that waiting is already causing conflict and that they need help coordinating roles. Lewis is quiet during the conversation; later he says he worries Ruth is making decisions around his disability instead of her own needs. Ruth acknowledges that she has not told the children everything she has been thinking because she does not want to upset them. She requests that the social worker help the family talk without assigning one person to be the decision maker for everyone."
+        "group": "Initial client encounter",
+        "text": "Ruth says she understands that the treatment team is concerned but does not know which parts of the plan are negotiable. She asks if she can tell you what she does not want before the family meeting. She explains that she wishes to avoid unnecessary hospital trips but also does not want Lewis left unsupported. Erin arrives carrying a notebook of questions and asks whether discussing practical preparations will make Ruth lose hope. Maya responds that waiting is already causing conflict and that they need help coordinating roles. Lewis is quiet during the conversation; later he says he worries Ruth is making decisions around his disability instead of her own needs. Ruth acknowledges that she has not told the children everything she has been thinking because she does not want to upset them. She requests that the social worker help the family talk without assigning one person to be the decision maker for everyone.\n\nDuring the meeting, you ask each family member what would make the next week feel more manageable. Erin wants a written description of the medical plan; Maya wants to know which days someone can visit. Lewis asks whether meals can be arranged without his having to call the children every afternoon. Ruth pauses, then says she would like one evening when nobody asks how she feels. “I want to watch a film with him and talk about something else.” The family agrees to meet again but has not agreed on what to discuss first."
       },
       {
-        "heading": "Additional records and perspectives",
-        "text": "Oncology note: treatment options discussed; patient requested more information at next visit. Erin recalls hoping for another treatment; Maya recalls a discussion about symptom support. No consensus about household support documented."
+        "heading": "Oncology note",
+        "text": "treatment options discussed; patient requested more information at next visit.",
+        "group": "Supporting records"
+      },
+      {
+        "heading": "Family accounts",
+        "text": "Erin recalls hoping for another treatment; Maya recalls a discussion about symptom support. No consensus about household support documented.",
+        "group": "Supporting records"
       }
     ]
   },
@@ -801,39 +1140,53 @@
     "sections": [
       {
         "heading": "Client profile",
-        "text": "Keisha (she/her), 31, parent of two children. Works in a childcare center and has access to her own phone, but shares housing and some expenses with her partner."
+        "text": "Keisha (she/her), 31, parent of two children. Works in a childcare center and has access to her own phone, but shares housing and some expenses with her partner.",
+        "group": "Intake information"
       },
       {
         "heading": "Practice setting",
-        "text": "Community advocacy service; initial confidential appointment at the request of Keisha after speaking with a friend."
+        "text": "Community advocacy service; initial confidential appointment at the request of Keisha after speaking with a friend.",
+        "group": "Intake information"
       },
       {
         "heading": "Referral or presenting concern",
-        "text": "She reports that arguments at home have become more frightening and that her partner has tried to control access to money. A friend has encouraged her to leave immediately."
+        "text": "She reports that arguments at home have become more frightening and that her partner has tried to control access to money. A friend has encouraged her to leave immediately.",
+        "group": "Intake information"
       },
       {
         "heading": "Relevant history",
-        "text": "Keisha has previously stayed with relatives after an argument and returned home. She says previous encounters with helping agencies felt judgmental. She has concerns about continuity of childcare and work if she relocates."
+        "text": "Keisha has previously stayed with relatives after an argument and returned home. She says previous encounters with helping agencies felt judgmental. She has concerns about continuity of childcare and work if she relocates.",
+        "group": "Intake information"
       },
       {
         "heading": "Client goals and preferences",
-        "text": "She wants to explore options without being pressured into making an immediate decision. She wants her children to maintain stability and asks which services can be accessed without involving her partner."
+        "text": "She wants to explore options without being pressured into making an immediate decision. She wants her children to maintain stability and asks which services can be accessed without involving her partner.",
+        "group": "Intake information"
       },
       {
         "heading": "Strengths and supports",
-        "text": "A coworker is supportive; Keisha has some independent income and keeps important documents accessible. She has identified a relative she can contact if needed."
+        "text": "A coworker is supportive; Keisha has some independent income and keeps important documents accessible. She has identified a relative she can contact if needed.",
+        "group": "Intake information"
       },
       {
         "heading": "Circumstances and access",
-        "text": "Housing options are limited and some services require schedule changes. Keisha worries about confidentiality, cost, and possible changes to family arrangements. The social worker has not yet clarified immediate safety needs in private."
+        "text": "Housing options are limited and some services require schedule changes. Keisha worries about confidentiality, cost, and possible changes to family arrangements. The social worker has not yet clarified immediate safety needs in private.",
+        "group": "Intake information"
       },
       {
         "heading": "Case narrative",
-        "text": "Keisha tells you she nearly canceled because her friend said the organization would make her leave. She says she wants help but is not ready to be told what to do. She describes a weekend when her partner apologized and she felt relieved, followed by a weekday when she was repeatedly questioned about spending. She worries that people think she is inconsistent because she has both positive and frightening experiences in the relationship. She describes carefully arranging childcare and transport and says it matters that the children continue attending the same school. She would like to know what assistance is available even if she chooses not to relocate today. She asks whether she can return later if she changes her mind. She also wants help determining what information can be kept private before sharing more."
+        "group": "Initial client encounter",
+        "text": "Keisha tells you she nearly canceled because her friend said the organization would make her leave. She says she wants help but is not ready to be told what to do. She describes a weekend when her partner apologized and she felt relieved, followed by a weekday when she was repeatedly questioned about spending. She worries that people think she is inconsistent because she has both positive and frightening experiences in the relationship. She describes carefully arranging childcare and transport and says it matters that the children continue attending the same school. She would like to know what assistance is available even if she chooses not to relocate today. She asks whether she can return later if she changes her mind. She also wants help determining what information can be kept private before sharing more.\n\nYou ask Keisha if there are parts of the situation she would like to talk about before discussing available services. She explains that a coworker offered to take her children to school if she ever needed help, but she has not accepted because she does not want the coworker involved in her private life. She describes keeping track of household expenses and wanting a clearer picture of what money is available to her. “I need to know what I can do before I decide what I'm doing.” She asks to confirm how any follow-up communication would work."
       },
       {
-        "heading": "Additional records and perspectives",
-        "text": "Self-referral intake: client requested information about housing, finances, and confidential supports; did not request a predetermined outcome. Friend’s comment as reported by Keisha: “I don’t understand why you haven’t left yet.”"
+        "heading": "Self-referral intake",
+        "text": "client requested information about housing, finances, and confidential supports; did not request a predetermined outcome.",
+        "group": "Supporting records"
+      },
+      {
+        "heading": "Friend’s comment as reported by Keisha",
+        "text": "“I don’t understand why you haven’t left yet.”",
+        "group": "Supporting records"
       }
     ]
   },
@@ -843,39 +1196,53 @@
     "sections": [
       {
         "heading": "Client profile",
-        "text": "Owen (he/him), 53, long-term public library employee. His husband died eight months ago. Lives alone with two cats."
+        "text": "Owen (he/him), 53, long-term public library employee. His husband died eight months ago. Lives alone with two cats.",
+        "group": "Intake information"
       },
       {
         "heading": "Practice setting",
-        "text": "Employee assistance program; referral initiated by a supervisor after several changes in work performance."
+        "text": "Employee assistance program; referral initiated by a supervisor after several changes in work performance.",
+        "group": "Intake information"
       },
       {
         "heading": "Referral or presenting concern",
-        "text": "Supervisor reports that Owen has been quieter, missed a deadline, and appears distracted. His sister believes he should have returned to his normal routine by now."
+        "text": "Supervisor reports that Owen has been quieter, missed a deadline, and appears distracted. His sister believes he should have returned to his normal routine by now.",
+        "group": "Intake information"
       },
       {
         "heading": "Relevant history",
-        "text": "He took four weeks of leave after the death. He reports that familiar places sometimes bring unexpected sadness. He previously found a bereavement group uncomfortable because the conversations assumed participants had different family structures."
+        "text": "He took four weeks of leave after the death. He reports that familiar places sometimes bring unexpected sadness. He previously found a bereavement group uncomfortable because the conversations assumed participants had different family structures.",
+        "group": "Intake information"
       },
       {
         "heading": "Client goals and preferences",
-        "text": "He wants flexibility to manage difficult days, to retain his job, and to be able to talk about his husband without colleagues becoming uncomfortable. He is uncertain whether he wants ongoing counseling."
+        "text": "He wants flexibility to manage difficult days, to retain his job, and to be able to talk about his husband without colleagues becoming uncomfortable. He is uncertain whether he wants ongoing counseling.",
+        "group": "Intake information"
       },
       {
         "heading": "Strengths and supports",
-        "text": "Close friendships, a longstanding connection to the library, humor, and interest in community gardening. He has maintained household responsibilities and contacts his sister regularly."
+        "text": "Close friendships, a longstanding connection to the library, humor, and interest in community gardening. He has maintained household responsibilities and contacts his sister regularly.",
+        "group": "Intake information"
       },
       {
         "heading": "Circumstances and access",
-        "text": "His employer offers limited counseling visits. Owen worries about confidentiality and whether accepting services will affect the supervisor’s view of his competence."
+        "text": "His employer offers limited counseling visits. Owen worries about confidentiality and whether accepting services will affect the supervisor’s view of his competence.",
+        "group": "Intake information"
       },
       {
         "heading": "Case narrative",
-        "text": "Owen explains that he still enjoys working with patrons, but particular events can unexpectedly remind him of his husband. He can recall many days when he felt engaged and one day when he went home early after seeing a book they had read together. He says the hardest part is that people stopped asking about his husband months ago. His supervisor recalls that Owen used to volunteer for additional shifts and wonders if the current pattern indicates poor motivation. Owen describes intentionally declining overtime so he can have dinner with friends. He feels conflicted about whether his way of grieving is something he needs help with or a reasonable response to what happened. He is open to learning what support might look like if it does not require treating his grief as a problem to be eliminated. He asks whether you can help him explain his needs at work without disclosing personal information he would rather keep private."
+        "group": "Initial client encounter",
+        "text": "Owen explains that he still enjoys working with patrons, but particular events can unexpectedly remind him of his husband. He can recall many days when he felt engaged and one day when he went home early after seeing a book they had read together. He says the hardest part is that people stopped asking about his husband months ago. His supervisor recalls that Owen used to volunteer for additional shifts and wonders if the current pattern indicates poor motivation. Owen describes intentionally declining overtime so he can have dinner with friends. He feels conflicted about whether his way of grieving is something he needs help with or a reasonable response to what happened. He is open to learning what support might look like if it does not require treating his grief as a problem to be eliminated. He asks whether you can help him explain his needs at work without disclosing personal information he would rather keep private.\n\nYou ask Owen what he would notice if things at work became easier. He says he would be able to concentrate on ordering books and feel comfortable taking a short break when a conversation unexpectedly reminds him of his husband. He remembers a coworker quietly taking over the desk once without asking him to explain. “That was the first time I didn't feel like I had to make someone else less uncomfortable.” Asked whether he wants to talk about his husband here, he says that sometimes he would, but he does not want that to become the only thing people ask him about."
       },
       {
-        "heading": "Additional records and perspectives",
-        "text": "Supervisor note: two missed deadlines this quarter; customer feedback remains positive. Owen reports sleep varies and that he has begun attending gardening events again. Sister’s concerns are documented only through Owen’s report."
+        "heading": "Supervisor note",
+        "text": "two missed deadlines this quarter; customer feedback remains positive.",
+        "group": "Supporting records"
+      },
+      {
+        "heading": "Client account",
+        "text": "Owen reports sleep varies and that he has begun attending gardening events again. Sister’s concerns are documented only through Owen’s report.",
+        "group": "Supporting records"
       }
     ]
   },
@@ -885,39 +1252,58 @@
     "sections": [
       {
         "heading": "Client profile",
-        "text": "Hanan (she/her), 58, arrived in the United States seven years ago through a resettlement program. Lives with her adult daughter and grandson. Prefers Arabic for complex health discussions."
+        "text": "Hanan (she/her), 58, arrived in the United States seven years ago through a resettlement program. Lives with her adult daughter and grandson. Prefers Arabic for complex health discussions.",
+        "group": "Intake information"
       },
       {
         "heading": "Practice setting",
-        "text": "Federally qualified community health center; referral for missed appointments and difficulty completing follow-up care."
+        "text": "Federally qualified community health center; referral for missed appointments and difficulty completing follow-up care.",
+        "group": "Intake information"
       },
       {
         "heading": "Referral or presenting concern",
-        "text": "Clinician notes that Hanan has not completed two recommended follow-up appointments and appears hesitant to discuss symptoms. Daughter reports that appointment scheduling has been difficult."
+        "text": "Clinician notes that Hanan has not completed two recommended follow-up appointments and appears hesitant to discuss symptoms. Daughter reports that appointment scheduling has been difficult.",
+        "group": "Intake information"
       },
       {
         "heading": "Relevant history",
-        "text": "Hanan describes having been separated from family during migration and losing important paperwork. She has received healthcare in several settings and remembers one appointment where an interpreter was not available. She sometimes seeks advice from relatives abroad."
+        "text": "Hanan describes having been separated from family during migration and losing important paperwork. She has received healthcare in several settings and remembers one appointment where an interpreter was not available. She sometimes seeks advice from relatives abroad.",
+        "group": "Intake information"
       },
       {
         "heading": "Client goals and preferences",
-        "text": "She wants a clearer understanding of the care plan and to make decisions without depending on her daughter for every conversation. She wants appointments to accommodate family responsibilities and privacy."
+        "text": "She wants a clearer understanding of the care plan and to make decisions without depending on her daughter for every conversation. She wants appointments to accommodate family responsibilities and privacy.",
+        "group": "Intake information"
       },
       {
         "heading": "Strengths and supports",
-        "text": "Strong extended family ties, involvement in a local community organization, and regular attendance at appointments when transportation and interpretation are available."
+        "text": "Strong extended family ties, involvement in a local community organization, and regular attendance at appointments when transportation and interpretation are available.",
+        "group": "Intake information"
       },
       {
         "heading": "Circumstances and access",
-        "text": "The clinic’s interpreter availability varies. Hanan does not use the patient portal independently. Transportation requires arranging rides in advance. Her daughter works changing shifts."
+        "text": "The clinic’s interpreter availability varies. Hanan does not use the patient portal independently. Transportation requires arranging rides in advance. Her daughter works changing shifts.",
+        "group": "Intake information"
       },
       {
         "heading": "Case narrative",
-        "text": "Hanan’s daughter begins answering intake questions and says her mother gets anxious at medical visits. Through an interpreter, Hanan explains that she finds it difficult when a provider asks about one concern and then changes the topic before explaining what will happen. She says she once left a visit uncertain whether a test was optional or required. She is enthusiastic about meeting a clinician who speaks her language and remembers one who explained the plan using a diagram. Her daughter says she can help interpret but Hanan quietly says there are questions she does not want to discuss with family. Hanan asks whether the clinic can arrange a conversation with an interpreter she has never met before and whether the same person will attend subsequent visits. She reports worrying about being a burden to her daughter. She wants written instructions in a format she can understand and use when alone."
+        "group": "Initial client encounter",
+        "text": "Hanan’s daughter begins answering intake questions and says her mother gets anxious at medical visits. Through an interpreter, Hanan explains that she finds it difficult when a provider asks about one concern and then changes the topic before explaining what will happen. She says she once left a visit uncertain whether a test was optional or required. She is enthusiastic about meeting a clinician who speaks her language and remembers one who explained the plan using a diagram. Her daughter says she can help interpret but Hanan quietly says there are questions she does not want to discuss with family. Hanan asks whether the clinic can arrange a conversation with an interpreter she has never met before and whether the same person will attend subsequent visits. She reports worrying about being a burden to her daughter. She wants written instructions in a format she can understand and use when alone.\n\nYou ask Hanan to describe the last appointment that went well. She recalls a clinician writing down three items and explaining which one she needed to do first. Her daughter says she usually organizes all appointments through her own phone. Hanan explains that this works for scheduling but not when a message includes a question about symptoms. She opens a small notebook with dates and notes in Arabic. “I can remember what I need to do when I understand why I'm doing it.” She asks whether the next visit can include time for her to ask questions privately."
       },
       {
-        "heading": "Additional records and perspectives",
-        "text": "Scheduling record: two missed appointments, both scheduled by automated messages in English. Daughter reports that one fell during a work shift. Previous clinical note: “Patient nods in agreement; interpreter unavailable.”"
+        "heading": "Scheduling record",
+        "text": "two missed appointments, both scheduled by automated messages in English.",
+        "group": "Supporting records"
+      },
+      {
+        "heading": "Daughter's account",
+        "text": "Daughter reports that one fell during a work shift.",
+        "group": "Supporting records"
+      },
+      {
+        "heading": "Previous clinical note",
+        "text": "“Patient nods in agreement; interpreter unavailable.”",
+        "group": "Supporting records"
       }
     ]
   }
