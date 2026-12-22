@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>EBP Case Vignette Generator | SOW 5404</title>
+<title>EBP Case Vignette Generator</title>
 <style>
 :root { color-scheme:light; --garnet:#782f40; --ink:#22252a; --muted:#4f555c; --paper:#fff; --background:#f5f3f0; --border:#bcb8b1; --focus:#005ea2; font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
 * { box-sizing:border-box; } body { margin:0; background:var(--background); color:var(--ink); font-size:1rem; line-height:1.65; }
 .wrap { max-width:72rem; margin:auto; padding:clamp(1rem,3vw,2rem); }
 header { background:#fff; border-top:0.45rem solid var(--garnet); border-bottom:1px solid var(--border); }
 .eyebrow { font-weight:650; color:var(--garnet); margin:0; }
-h1,h2,h3 { line-height:1.25; } h1 { font-size:clamp(1.9rem,4vw,2.8rem); margin:.3rem 0 .6rem; } h2 { font-size:1.55rem; margin:0 0 .65rem; } h3 { font-size:1.12rem; color:var(--garnet); margin:0 0 .4rem; }
+h1,h2,h3,h4 { line-height:1.25; } h1 { font-size:clamp(1.9rem,4vw,2.8rem); margin:.3rem 0 .6rem; } h2 { font-size:1.55rem; margin:0 0 .65rem; } h3 { font-size:1.12rem; color:var(--garnet); margin:0 0 .4rem; }
 p { margin:.45rem 0 1rem; } p:last-child { margin-bottom:0; }
 .skip { position:absolute; top:-8rem; left:1rem; z-index:10; background:#fff; padding:.8rem; color:#052b50; } .skip:focus { top:1rem; }
 .panel { background:var(--paper); border:1px solid var(--border); border-radius:.7rem; padding:clamp(1rem,3vw,1.6rem); margin-bottom:1.25rem; }
@@ -22,19 +22,31 @@ label { display:block; font-weight:650; margin-bottom:.3rem; } select { min-widt
 .case-header { border-bottom:2px solid var(--garnet); padding-bottom:1rem; margin-bottom:1.2rem; }
 .case-id { font-weight:650; color:var(--muted); margin:0 0 .3rem; }
 .case-actions { display:flex; flex-wrap:wrap; gap:.6rem; margin-top:1rem; }
-.case-content { max-width:80ch; } .case-section { margin:0 0 1.4rem; padding-bottom:1.25rem; border-bottom:1px solid #dedbd5; } .case-section:last-child { border:0; margin:0; padding:0; }
+.case-content { max-width:100%; }
+.case-document { margin:0 0 1.5rem; border:1px solid var(--border); border-radius:.45rem; overflow:hidden; }
+.case-document:last-child { margin-bottom:0; }
+.document-title { font-size:1.25rem; color:var(--ink); background:#f1ede7; border-bottom:1px solid var(--border); padding:.85rem 1.2rem; margin:0; }
+.document-body { padding:clamp(1rem,3vw,1.5rem); }
+.intake .document-body { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr)); gap:1.2rem 2rem; }
+.case-section { margin:0; min-width:0; }
+.case-section h4 { font-size:1rem; color:var(--garnet); margin:0 0 .4rem; }
+.encounter { border-top:4px solid var(--garnet); }
+.encounter .document-body { max-width:83ch; margin:0 auto; font-size:1.0625rem; line-height:1.8; }
+.records .document-body { display:grid; gap:1rem; }
+.records .case-section { background:#f9f8f6; border:1px solid #d5d0c8; border-left:4px solid var(--garnet); border-radius:.25rem; padding:1rem; }
+.case-section p { overflow-wrap:anywhere; }
 .case-section p { white-space:pre-line; } footer { color:var(--muted); font-size:.9rem; padding-bottom:2rem; }
 [hidden] { display:none!important; } @media(max-width:480px) { .controls > button,.case-actions > button,.lookup { width:100%; } }
-@media print { header,.selection,.case-actions,footer,.skip,#status { display:none!important; } body,.panel { background:white;color:black; } .wrap,.panel { border:none;padding:0;max-width:none; } .case-content { max-width:none; } .case-section { border:0; break-inside:auto; } h2,h3 { color:black;break-after:avoid; } }
+@media print { header,.selection,.case-actions,footer,.skip,#status { display:none!important; } body,.panel { background:white;color:black; } .wrap,.panel { border:none;padding:0;max-width:none; } .case-content { max-width:none; } .case-section { border:0; break-inside:auto; } h2,h3,h4 { color:black;break-after:avoid; } .case-document { border:0; overflow:visible; } .document-title,.records .case-section { background:white; color:black; } .intake .document-body,.records .document-body { display:block; } .document-body { padding:0; } .encounter .document-body { max-width:none; font-size:1rem; } .case-section { margin:1rem 0; break-inside:auto; } }
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
-<header><div class="wrap"><p class="eyebrow">SOW 5404 | Spring 2027</p><h1>EBP Case Vignette Generator</h1><p>Introduction to Social Work Research</p></div></header>
+<header><div class="wrap"><h1>EBP Case Vignette Generator</h1></div></header>
 <main id="main" class="wrap">
 <section class="panel selection" aria-labelledby="choose-heading">
 <h2 id="choose-heading">Choose a client vignette</h2>
-<p>Draw a case, read it carefully, then select it for your EBP Process Note. Save a copy and record its case identifier so you can return to the same case for your checkpoint and final paper. Write your assignment in your own word processor, not on this site.</p>
+<p>Open a fictional client case file, review the intake, encounter, and supporting records, then select it for your EBP Process Note. Save a copy and record its case identifier so you can return to the same case for your checkpoint and final paper. Write your assignment in your own word processor, not on this site.</p>
 <div class="controls">
 <button class="primary" id="random" type="button" disabled>Randomize case</button>
 <div class="lookup"><label for="lookup">Find a case by identifier or name</label><select id="lookup" disabled><option value="">Select a case</option></select></div>
@@ -65,7 +77,14 @@ const $=id=>document.getElementById(id);
 let bank=[], current=null, selected=false;
 const label = c => c.id+" | "+c.name;
 function announce(msg) { if($("case").hidden) $("status").textContent=msg; else $("case-status").textContent=msg; }
-function caseText(c) { return ["Evidence-Based Practice Case Vignette","SOW 5404, Spring 2027",c.id+" | "+c.name,"Fictional educational case",...c.sections.flatMap(s=>[s.heading,s.text])].join("\n\n")+"\n"; }
+const documentGroups = [
+ ["Intake information","intake"],
+ ["Initial client encounter","encounter"],
+ ["Supporting records","records"]
+];
+function caseText(c) {
+ return ["Evidence-Based Practice Client Case File",c.id+" | "+c.name,"Fictional educational case",...documentGroups.flatMap(([group])=>[group.toUpperCase(),...c.sections.filter(s=>s.group===group).flatMap(s=>s.heading==="Case narrative"?[s.text]:[s.heading,s.text])])].join("\n\n")+"\n";
+}
 function setSelected(value) {
  selected=value;
  $("random").disabled=value; $("lookup").disabled=value; $("retrieve").disabled=value;
@@ -75,13 +94,19 @@ function setSelected(value) {
  history.replaceState(null,"",url);
 }
 function show(c, lock=false, focus=true) {
- current=c; $("case").hidden=false; $("case-title").textContent=c.name; $("case-id").textContent="Case identifier: "+c.id;
+ current=c; $("case").hidden=false; $("case-title").textContent="Client case file: "+c.name; $("case-id").textContent="Case identifier: "+c.id;
  $("lookup").value=c.id; $("content").replaceChildren();
- c.sections.forEach(s=>{
- const section=document.createElement("section");section.className="case-section";
- const h=document.createElement("h3");h.textContent=s.heading;section.append(h);
+ documentGroups.forEach(([group,style],i)=>{
+ const doc=document.createElement("section");doc.className="case-document "+style;
+ const title=document.createElement("h3");title.id="document-title-"+i;title.className="document-title";title.textContent=group;doc.setAttribute("aria-labelledby",title.id);doc.append(title);
+ const body=document.createElement("div");body.className="document-body";doc.append(body);
+ c.sections.filter(s=>s.group===group).forEach(s=>{
+ const section=document.createElement("div");section.className="case-section";
+ if(s.heading!=="Case narrative"){const h=document.createElement("h4");h.textContent=s.heading;section.append(h);}
  s.text.split(/\n\s*\n/).forEach(part=>{const p=document.createElement("p");p.textContent=part;section.append(p)});
- $("content").append(section);
+ body.append(section);
+ });
+ $("content").append(doc);
  });
  setSelected(lock); announce(lock?"Selected case "+label(c)+". Download a copy for your records.":"Opened "+label(c)+". Review the vignette, then select this case if you wish.");
  if(focus) $("case-title").focus();
@@ -115,7 +140,7 @@ $("copy").addEventListener("click",copy);
 $("print").addEventListener("click",()=>{if(current)window.print()});
 async function init(){
  try {
- const res=await fetch("data/cases-2027.json");if(!res.ok)throw new Error("Failed to load cases");
+ const res=await fetch("data/cases-2027.json?v=2");if(!res.ok)throw new Error("Failed to load cases");
  bank=await res.json();
  if(!Array.isArray(bank)||!bank.length||bank.some(c=>!c.id||!c.name||!Array.isArray(c.sections)))throw new Error("Invalid data");
  bank.forEach(c=>{const option=document.createElement("option");option.value=c.id;option.textContent=label(c);$("lookup").append(option);});
